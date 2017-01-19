@@ -6,4 +6,5 @@ This section contains PowerShell scripts which automate the download and extract
 - FYI: The downloaded PDB is actually compressed in CAB format so we expand them at the end to their actual .PDB form.
 
 SQL Server vNext
-SQL Server 2016
+
+[SQL Server 2016](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbol-files-for-SQL-Server-2016-releases)
