@@ -31,20 +31,20 @@
     expand.exe -r <somepath>\*.cab <somepath>\extracted
 
 # SQL Server 2016 RTM CU3 (13.0.2186.6)
-	New-Item -Type Directory -Path e:\temp\sqlpublicpdbs\2015.0130.2186.06 -ErrorAction SilentlyContinue
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/2ff2ffcd1aec4430a320031a5b39932a2/sqldk.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\sqldk.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/7a54654444b3498ea417d266f13be4852/sqlmin.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\sqlmin.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/9554edfa9c98497691f273323bcb95cc2/sqllang.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\sqllang.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqltses.pdb/c8625b8816e14ab5b1ff2831407f971f2/sqltses.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\sqltses.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlaccess.pdb/3293fd4acafd48539b54f36145afa5a62/sqlaccess.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\sqlaccess.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/qds.pdb/2581ec9c9a2d477fb3e3b1d87b7a7db42/qds.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\qds.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkruntime.pdb/dcb6d2efe1284ce697e4291b198fccce1/hkruntime.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\hkruntime.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkengine.pdb/38d5d0c4e3e94a128f0e8e61535485481/hkengine.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\hkengine.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkcompile.pdb/f198f8dfc2304e189df71ef4b47851fb1/hkcompile.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\hkcompile.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/9535038ce47847eca6d1a33db6a7497b1/SQLOS.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\SQLOS.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/f4a805d2b05c4cf0ac5538e5c9d3ef122/sqlservr.pd_' -OutFile 'e:\temp\sqlpublicpdbs\2015.0130.2186.06\sqlservr.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
-	New-Item -Type Directory -Path e:\temp\sqlpublicpdbs\2015.0130.2186.06\extracted -ErrorAction SilentlyContinue
-	expand.exe -r e:\temp\sqlpublicpdbs\2015.0130.2186.06\*.cab e:\temp\sqlpublicpdbs\2015.0130.2186.06\extracted
+	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/2ff2ffcd1aec4430a320031a5b39932a2/sqldk.pd_' -OutFile '<somepath>\sqldk.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/7a54654444b3498ea417d266f13be4852/sqlmin.pd_' -OutFile '<somepath>\sqlmin.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/9554edfa9c98497691f273323bcb95cc2/sqllang.pd_' -OutFile '<somepath>\sqllang.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqltses.pdb/c8625b8816e14ab5b1ff2831407f971f2/sqltses.pd_' -OutFile '<somepath>\sqltses.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlaccess.pdb/3293fd4acafd48539b54f36145afa5a62/sqlaccess.pd_' -OutFile '<somepath>\sqlaccess.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/qds.pdb/2581ec9c9a2d477fb3e3b1d87b7a7db42/qds.pd_' -OutFile '<somepath>\qds.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkruntime.pdb/dcb6d2efe1284ce697e4291b198fccce1/hkruntime.pd_' -OutFile '<somepath>\hkruntime.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkengine.pdb/38d5d0c4e3e94a128f0e8e61535485481/hkengine.pd_' -OutFile '<somepath>\hkengine.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkcompile.pdb/f198f8dfc2304e189df71ef4b47851fb1/hkcompile.pd_' -OutFile '<somepath>\hkcompile.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/9535038ce47847eca6d1a33db6a7497b1/SQLOS.pd_' -OutFile '<somepath>\SQLOS.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/f4a805d2b05c4cf0ac5538e5c9d3ef122/sqlservr.pd_' -OutFile '<somepath>\sqlservr.cab' # File version 2015.0130.2186.06 ((SQL16_RTM_QFE-CU).161031-1738)
+	New-Item -Type Directory -Path <somepath>\extracted -ErrorAction SilentlyContinue
+	expand.exe -r <somepath>\*.cab <somepath>\extracted
 
 # SQL Server 2016 RTM CU2 (13.0.2164.0)
 	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
