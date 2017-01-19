@@ -14,3 +14,18 @@
 	New-Item -Type Directory -Path <somepath>\extracted -ErrorAction SilentlyContinue
 	expand.exe -r <somepath>\*.cab <somepath>\extracted
 
+# SQL Server 2014 SP1 CU7 (12.0.4459.0)
+	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/9e6af119e0f34e8284af02aeb6c2aed32/sqldk.pd_' -OutFile '<somepath>\sqldk.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/2be68cda7aca40769bedc7911c47199e2/sqlmin.pd_' -OutFile '<somepath>\sqlmin.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/51a3a33ea06c4b6fa7ba5f3a872f475b2/sqllang.pd_' -OutFile '<somepath>\sqllang.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqltses.pdb/e90c807a4c35455a820c37c0d50b4b232/sqltses.pd_' -OutFile '<somepath>\sqltses.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlaccess.pdb/b61b9c7dcab24b45922994aca824ef672/sqlaccess.pd_' -OutFile '<somepath>\sqlaccess.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/qds.pdb/619dd10c6677476c9b9d849815196fa32/qds.pd_' -OutFile '<somepath>\qds.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkruntime.pdb/433c6e1e9a8945498db235a0b52cde5e1/hkruntime.pd_' -OutFile '<somepath>\hkruntime.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkengine.pdb/fa3d2944dc8846d3bcc61c2e7ee065281/hkengine.pd_' -OutFile '<somepath>\hkengine.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkcompile.pdb/58c10d6cf94142c985df4771e46cb2371/hkcompile.pd_' -OutFile '<somepath>\hkcompile.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/a27d505e013f4048877030aa5e518ea51/SQLOS.pd_' -OutFile '<somepath>\SQLOS.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/f27d6b48d60d41b685ab306cdd9a51ac2/sqlservr.pd_' -OutFile '<somepath>\sqlservr.cab' # File version 2014.0120.4459.00 ((SQL14_SP1_QFE-CU).160527-1445)
+	New-Item -Type Directory -Path <somepath>\extracted -ErrorAction SilentlyContinue
+	expand.exe -r <somepath>\*.cab <somepath>\extracted
