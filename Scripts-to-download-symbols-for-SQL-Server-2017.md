@@ -1,4 +1,4 @@
-# SQL Server 2017 CTP 2.0
+# SQL Server 2017 CTP 2.0 (14.0.500.272)
 
 	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
 	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlDK.pdb/286b07dc8b0043b5bbabd8ce27c4fa7d2/SqlDK.pd_' -OutFile '<somepath>\SqlDK.cab' # File version 2017.0140.0500.272 ((SQL_Main).170413-1809)
