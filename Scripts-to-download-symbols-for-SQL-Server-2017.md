@@ -1,3 +1,19 @@
+# SQL Server 2017 RC2 (14.0.900.75)
+	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlDK.pdb/a00f021a4f2645bc9674bedc706d0e152/SqlDK.pd_' -OutFile '<somepath>\SqlDK.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/61a7edbf84c24da9976406e3f0d47add2/sqlmin.pd_' -OutFile '<somepath>\sqlmin.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/16d19259bd8942d49a4af7458df8ba872/sqllang.pd_' -OutFile '<somepath>\sqllang.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/7c991963341c4491a7c40cc59754462a2/SqlTsEs.pd_' -OutFile '<somepath>\SqlTsEs.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlaccess.pdb/ecc1f94db566430db26f7c540ff734053/sqlaccess.pd_' -OutFile '<somepath>\sqlaccess.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/qds.pdb/fc073efb81e1446da44f020cb68d08902/qds.pd_' -OutFile '<somepath>\qds.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkruntime.pdb/89a2de32af2b4bf8849316a7757eb5831/hkruntime.pd_' -OutFile '<somepath>\hkruntime.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkengine.pdb/24114a944ab243c48ce544d5d82ece4d1/hkengine.pd_' -OutFile '<somepath>\hkengine.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkcompile.pdb/cd1521b8e0e240beb70e6c343bfe0afc1/hkcompile.pd_' -OutFile '<somepath>\hkcompile.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/37dba2649ffc4929b31364e391d9d3ed1/SQLOS.pd_' -OutFile '<somepath>\SQLOS.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/d9f6eeadf6cb4e4ba0ab7d038b35df8d2/sqlservr.pd_' -OutFile '<somepath>\sqlservr.cab' # File version 2017.0140.0900.75 ((SQL_Main).170727-1527)
+	New-Item -Type Directory -Path <somepath>\extracted -ErrorAction SilentlyContinue
+	expand.exe -r <somepath>\*.cab <somepath>\extracted
+
 # SQL Server 2017 RC1 (14.0.800.90)
 
 	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
