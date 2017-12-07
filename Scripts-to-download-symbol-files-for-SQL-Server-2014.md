@@ -1,5 +1,5 @@
 # SQL Server 2014 SP2 CU6 (12.0.5553.0)
-# Note that symbols for this build are archived as uncompressed .PDB files on the Microsoft Symbol Server.
+Note that symbols for this build are archived as uncompressed .PDB files on the Microsoft Symbol Server.
 
 	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
 	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/a4036c574e6b46ae9ab9b1e929c6f3502/sqldk.pdb' -OutFile '<somepath>\exsqldk.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
