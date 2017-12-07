@@ -1,3 +1,21 @@
+# SQL Server 2014 SP2 CU6 (12.0.5553.0)
+# Note that symbols for this build are archived as uncompressed .PDB files on the Microsoft Symbol Server.
+
+	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/a4036c574e6b46ae9ab9b1e929c6f3502/sqldk.pdb' -OutFile '<somepath>\exsqldk.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/0b507c7a317946669cf696309a0e45132/sqlmin.pdb' -OutFile '<somepath>\sqlmin.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/b347659403834dd3ad062a461ee04e802/sqllang.pdb' -OutFile '<somepath>\sqllang.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqltses.pdb/9fa7454734ec42bf8b7884d9aa12ad1d2/sqltses.pdb' -OutFile '<somepath>\sqltses.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlaccess.pdb/9d71438714da4617b1019dee8d06b6cc2/sqlaccess.pdb' -OutFile '<somepath>\sqlaccess.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/qds.pdb/ec37139fc00a4ae1bcd718ff795018892/qds.pdb' -OutFile '<somepath>\qds.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkruntime.pdb/eb036652c96448e3a29c35533b5b95fe1/hkruntime.pdb' -OutFile '<somepath>\hkruntime.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkengine.pdb/19756a4c39974ebebc70b22a6dca7eed1/hkengine.pdb' -OutFile '<somepath>\hkengine.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkcompile.pdb/368f403e1e42450394adb359212776ab1/hkcompile.pdb' -OutFile '<somepath>\hkcompile.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/7da4eb131fcd4ec48206f8a1e2cd7d321/SQLOS.pdb' -OutFile '<somepath>\SQLOS.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/2cbe3c6170014a8aa0bd5a2f76fd10052/sqlservr.pdb' -OutFile '<somepath>\sqlservr.pdb' # File version 2014.0120.5553.00 ((SQL14_SP2_QFE-CU).170628-1248)
+	New-Item -Type Directory -Path <somepath>\extracted -ErrorAction SilentlyContinue
+	expand.exe -r <somepath>\*.pdb <somepath>\extracted
+
 # SQL Server 2014 SP2 (12.0.5000.0)
 	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
 	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/9b03bed67fb8409cb0790cc7b223dad92/sqldk.pd_' -OutFile '<somepath>\sqldk.cab' # File version 2014.0120.5000.00 ((SQL14_PCU_main).160617-1804)
