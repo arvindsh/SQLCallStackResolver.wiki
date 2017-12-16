@@ -1,3 +1,31 @@
+# SQL Server 2017 CU2 (14.0.3008.27)
+	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlDK.pdb/3138403f1ce44cc1969afc40973749f12/SqlDK.pdb' -OutFile '<somepath>\SqlDK.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/f1a833a2d2c34202b7302121de112bd32/sqlmin.pdb' -OutFile '<somepath>\sqlmin.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/40d5a1efad844abfa5a689f2e49153e12/sqllang.pdb' -OutFile '<somepath>\sqllang.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/a1dfaae5bf0f4d5691487e1d7ca137fe2/SqlTsEs.pdb' -OutFile '<somepath>\SqlTsEs.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlaccess.pdb/abc003696f9c4269b13c4e246bd6d10e2/sqlaccess.pdb' -OutFile '<somepath>\sqlaccess.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/qds.pdb/8d19325e37f34ec5b6f4ebe1ea29978e2/qds.pdb' -OutFile '<somepath>\qds.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkruntime.pdb/9496aab8e37448c5ad97fde8635a3d201/hkruntime.pdb' -OutFile '<somepath>\hkruntime.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkengine.pdb/d984365873cb4a10a728e6f95b206aef1/hkengine.pdb' -OutFile '<somepath>\hkengine.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkcompile.pdb/5c90a79531e94e37ba58d8993b04e1201/hkcompile.pdb' -OutFile '<somepath>\hkcompile.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/edcf09de5c5a482991e58e26301562341/SQLOS.pdb' -OutFile '<somepath>\SQLOS.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/11a2d383108e4e49bac7214a5c4e7c2e2/sqlservr.pdb' -OutFile '<somepath>\sqlservr.pdb' # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
+
+# SQL Server 2017 CU1 (14.0.3006.16)
+	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlDK.pdb/87eba05ec89242d9927509fa7cd4df222/SqlDK.pdb' -OutFile '<somepath>\SqlDK.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/e801003d9d0e480aaf2a9961f14722be2/sqlmin.pdb' -OutFile '<somepath>\sqlmin.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/5eb2d9b1ed7647099675595f5c1af9542/sqllang.pdb' -OutFile '<somepath>\sqllang.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/dfeb0841aebc48fc92d2ebce8243d6b02/SqlTsEs.pdb' -OutFile '<somepath>\SqlTsEs.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlaccess.pdb/133d9c8bada14ea89a11c0c505f8c2412/sqlaccess.pdb' -OutFile '<somepath>\sqlaccess.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/qds.pdb/c7ef60b6dc0c4068a48974e6dcf589e42/qds.pdb' -OutFile '<somepath>\qds.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkruntime.pdb/e1feb096228e45b4ad3fd948d10b06f21/hkruntime.pdb' -OutFile '<somepath>\hkruntime.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkengine.pdb/fc74cd37bd3c40f1a63232f24b9861621/hkengine.pdb' -OutFile '<somepath>\hkengine.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkcompile.pdb/88d42585c0844b0493b3383459c778cb1/hkcompile.pdb' -OutFile '<somepath>\hkcompile.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/85149cd8bce34a5d80e738205084b92a1/SQLOS.pdb' -OutFile '<somepath>\SQLOS.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/641d7dfd397d4232a6cf7ccc61db3ec32/sqlservr.pdb' -OutFile '<somepath>\sqlservr.pdb' # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+
 # SQL Server 2017 RTM (14.0.1000.169)
 	New-Item -Type Directory -Path e:\temp\sqlpublicpdbs\2017.0140.1000.169 -ErrorAction SilentlyContinue
 	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlDK.pdb/3cbcf6039e774ef7b3216ad46ed66e162/SqlDK.pdb' -OutFile 'e:\temp\sqlpublicpdbs\2017.0140.1000.169\SqlDK.pdb' # File version 2017.0140.1000.169 ((SQLServer).170822-2340)
