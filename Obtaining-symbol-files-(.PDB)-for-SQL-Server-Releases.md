@@ -6,6 +6,7 @@ This section contains PowerShell scripts which automate the download and extract
 - FYI: The downloaded PDB is actually compressed in CAB format so we expand them at the end to their actual .PDB form.
 
 Please click on one of the links below depending on the major version of SQL Server that you are looking at:
+* [SQL Server 2019](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbols-for-SQL-Server-2019)
 * [SQL Server 2017](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbols-for-SQL-Server-vNext)
 * [SQL Server 2016](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbol-files-for-SQL-Server-2016-releases)
 * [SQL Server 2014](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbol-files-for-SQL-Server-2014)
