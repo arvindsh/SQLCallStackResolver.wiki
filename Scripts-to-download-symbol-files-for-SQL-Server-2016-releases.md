@@ -1,3 +1,17 @@
+# SQL Server 2016 SP1 GDR (13.0.4224.16)
+	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/e94689bb85f1482e99c35fbbf82c307f2/sqldk.pdb' -OutFile '<somepath>\sqldk.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/ae1f176f37284aaba30da0f7531e99d52/sqlmin.pdb' -OutFile '<somepath>\sqlmin.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/3bfccb49989e44e0997d7eb8ce47000d2/sqllang.pdb' -OutFile '<somepath>\sqllang.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqltses.pdb/c67299b0019b4fabb8fd099dfb51f2082/sqltses.pdb' -OutFile '<somepath>\sqltses.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlaccess.pdb/130d6b0653074210900a490241ab717a2/sqlaccess.pdb' -OutFile '<somepath>\sqlaccess.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/qds.pdb/f6a9aa53ebfd48b89a84312d001857272/qds.pdb' -OutFile '<somepath>\qds.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkruntime.pdb/423ff8dd9c8d4caaaffe70125600ef0f1/hkruntime.pdb' -OutFile '<somepath>\hkruntime.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkengine.pdb/62c885eed1f64621a2340047e8848b771/hkengine.pdb' -OutFile '<somepath>\hkengine.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/hkcompile.pdb/bf1dbe03f7314bb896dafd598a06e25e1/hkcompile.pdb' -OutFile '<somepath>\hkcompile.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/a61c82bcb3934cc2bee1459fa53ba14f1/SQLOS.pdb' -OutFile '<somepath>\SQLOS.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/5946fcf8e4ec41e2bda76c60b511b6aa2/sqlservr.pdb' -OutFile '<somepath>\sqlservr.pdb' # File version 2015.0130.4224.16 ((SQL16_SP1_GDR).180818-0420)
+
 # SQL Server 2016 SP1 CU7 (13.0.4466.4)
 	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
 	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/4fb77886edcf4e9d89fac79ebf7d1fea2/sqldk.pdb' -OutFile '<somepath>\sqldk.pdb' # File version 2015.0130.4466.04 ((SQL16_SP1_QFE-CU).171222-1041)
