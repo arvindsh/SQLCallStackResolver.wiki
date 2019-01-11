@@ -10,3 +10,4 @@ Please click on one of the links below depending on the major version of SQL Ser
 * [SQL Server 2017](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbols-for-SQL-Server-2017)
 * [SQL Server 2016](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbol-files-for-SQL-Server-2016-releases)
 * [SQL Server 2014](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbol-files-for-SQL-Server-2014)
+* [SQL Server 2012](https://github.com/arvindshmicrosoft/SQLCallStackResolver/wiki/Scripts-to-download-symbol-files-for-SQL-Server-2012)
