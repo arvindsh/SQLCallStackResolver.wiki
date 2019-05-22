@@ -1,3 +1,17 @@
+# Microsoft SQL Server 2019 (CTP 3.0) - 15.0.1600.8
+	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/8be214152c184afcaa324365f9c1a3b52/SqlDK.pdb' -OutFile '<somepath>\SqlDK.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/6bf39a278a27415e9aabfdb240d9ca612/sqlmin.pdb' -OutFile '<somepath>\sqlmin.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/c3e953f7f5704ce69b8ca62fbc62656b2/sqllang.pdb' -OutFile '<somepath>\sqllang.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/8e72849826824e919215135180d284d92/SqlTsEs.pdb' -OutFile '<somepath>\SqlTsEs.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/d0e0e82ed4be4852962c4ac90303107c1/sqlaccess.pdb' -OutFile '<somepath>\sqlaccess.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/3986538b627e42b982a5c663fa9751862/qds.pdb' -OutFile '<somepath>\qds.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/866191ebab104dd38be0a902d87762581/hkruntime.pdb' -OutFile '<somepath>\hkruntime.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/38304f5776fc4982a96cf4628dcc51941/hkengine.pdb' -OutFile '<somepath>\hkengine.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/3bfcef2ebbba4702af4be06c10c06f861/hkcompile.pdb' -OutFile '<somepath>\hkcompile.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/25b7cfed794846d8acfed97c702ba2cd1/SQLOS.pdb' -OutFile '<somepath>\SQLOS.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+	Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/a0d82d62e01542b9962d6093d402ebf62/sqlservr.pdb' -OutFile '<somepath>\sqlservr.pdb' # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
+
 # Microsoft SQL Server 2019 (CTP2.5) - 15.0.1500.28
 	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
 	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlDK.pdb/de490193e66048d4b8f93980b36f5cec2/SqlDK.pdb' -OutFile '<somepath>\SqlDK.pdb' # File version 2019.0150.1500.28 ((SQLServer).190415-2131)
