@@ -1,9 +1,0 @@
-# SQL Server 2012 SP4 GDR - KB4057116 (11.0.7462.6)
-	New-Item -Type Directory -Path <somepath> -ErrorAction SilentlyContinue
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqldk.pdb/97bc282def8043728f8e03d389c56c852/sqldk.pdb' -OutFile '<somepath>\sqldk.pdb' # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlmin.pdb/91c7c41bb798485595f5be3f1b3125e92/sqlmin.pdb' -OutFile '<somepath>\sqlmin.pdb' # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqllang.pdb/c31145b788cb4a25b9afbc0907f55d722/sqllang.pdb' -OutFile '<somepath>\sqllang.pdb' # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqltses.pdb/93e6f4ad739547b786cfddf1ead5f54f2/sqltses.pdb' -OutFile '<somepath>\sqltses.pdb' # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SqlAccess.pdb/d33e11ce15dc404d815419cc6dcae2ec1/SqlAccess.pdb' -OutFile '<somepath>\SqlAccess.pdb' # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/SQLOS.pdb/73dab384b2554d8792c8540ff7a066cb1/SQLOS.pdb' -OutFile '<somepath>\SQLOS.pdb' # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
-	Invoke-WebRequest -uri 'http://msdl.microsoft.com/download/symbols/sqlservr.pdb/9f5d751b247a4d8884a6c9a5e582dffa2/sqlservr.pdb' -OutFile '<somepath>\sqlservr.pdb' # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
