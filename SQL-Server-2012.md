@@ -32,6 +32,40 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/ad
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/339831825ec24abcb2fc18813066d2e82/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" # File version 2011.0110.7493.04 ((SQL11_SP4_QFE-OD).191224-2006 )
 ```
 
+# SQL Server 2012 SP4 Hotfix 4091266 - 11.0.7469.6 - x64 (4091266)
+``` powershell
+# SQL Server 2012 SP4 Hotfix 4091266 - 11.0.7469.6 - x64 (4091266)
+$outputFolder = 'c:\sqlsyms\11.0.7469.6' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/0f91402cd2414afc9a2e81c7af9af9f32/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/514d1b21c758466fa5812d26da1b58de2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/398932bbfb424772b785fed83bae34442/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqltses.pdb/c7875e26c11e47b2809ce5aa66cbb7662/sqltses.pdb' -OutFile "$outputFolder\sqltses.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlAccess.pdb/9b08807bc3514172b8d1a18707f257ca1/SqlAccess.pdb' -OutFile "$outputFolder\SqlAccess.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/57a1333981da48e5be28cd275e871d811/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/2b1e43f05e0547cfb3217e369e0ed18d1/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/d244e857cc9e4109b38ae22f6fb04fe71/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/94e0b5323ed6420ba2baef29da5dba1e1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/64a2e4d6a3b64ea28cca819f9e247d7c2/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+```
+
+# SQL Server 2012 SP4 Hotfix 4091266 - 11.0.7469.6 - x86 (4091266)
+``` powershell
+# SQL Server 2012 SP4 Hotfix 4091266 - 11.0.7469.6 - x86 (4091266)
+$outputFolder = 'c:\sqlsyms\11.0.7469.6' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/a95e440af92540b7a0216cca28c2e8b62/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/db6f725509df4ae384ffdca7d0b9eae32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/ef46921b8c7b447a8c115beb669e311c2/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqltses.pdb/f0fe075e9ebd4c29af2de0a8e1b1158e2/sqltses.pdb' -OutFile "$outputFolder\sqltses.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlAccess.pdb/d888cccc0fc440eeab4c46a2501cd7521/SqlAccess.pdb' -OutFile "$outputFolder\SqlAccess.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/0715c52891824ecb88d15cb3786666211/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/2f26128d326c4a6cbb38596802231c491/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/398336b2642b40a4bf1c2b5cc2a7b6bf1/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/10d83224d37e4629908ef64a9724085b1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/b423cb4eaac6424a9c4006d044788cc82/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
+```
+
 # SQL Server 2012 SP4 Security update - 11.0.7462.6 - x64 (4057116)
 ``` powershell
 # SQL Server 2012 SP4 Security update - 11.0.7462.6 - x64 (4057116)
