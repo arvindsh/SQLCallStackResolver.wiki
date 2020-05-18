@@ -11,3 +11,4 @@ Please click on one of the links below depending on the major version of SQL Ser
 * [SQL Server 2014](SQL-Server-2014)
 * [SQL Server 2012](SQL-Server-2012)
 * [SQL Server 2008 R2](SQL-Server-2008-R2)
+* [SQL Server 2008](SQL-Server-2008)
