@@ -1,7 +1,7 @@
 # SQL Server 2017 RTM CU20 - 14.0.3294.2 - x64 (KB4541283)
 ``` powershell
 # SQL Server 2017 RTM CU20 - 14.0.3294.2 - x64 (KB4541283)
-$outputFolder = 'c:\sqlsyms\14.0.3294.2' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3294.2\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/bee1fad8fac344258a08781c73e86ed52/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3294.02 ((SQL17_RTM_QFE-CU).200313-2113)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/2a5c5b4ca34b4406b4458d69ac3e4cae2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3294.02 ((SQL17_RTM_QFE-CU).200313-2113)
@@ -19,7 +19,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU19 - 14.0.3281.6 - x64 (KB4535007)
 ``` powershell
 # SQL Server 2017 RTM CU19 - 14.0.3281.6 - x64 (KB4535007)
-$outputFolder = 'c:\sqlsyms\14.0.3281.6' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3281.6\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/77d53ce9ab0d4543b6625be66af453422/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3281.06 ((SQL17_RTM_QFE-CU).200124-0352)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e19ffa5d57f24259a2a98fdd90289e152/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3281.06 ((SQL17_RTM_QFE-CU).200124-0352)
@@ -37,7 +37,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU18 - 14.0.3257.3 - x64 (KB4527377)
 ``` powershell
 # SQL Server 2017 RTM CU18 - 14.0.3257.3 - x64 (KB4527377)
-$outputFolder = 'c:\sqlsyms\14.0.3257.3' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3257.3\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/0cf29846f3c24e78ad6c68ffc23c958b2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3257.03 ((SQL17_RTM_QFE-CU).191116-0848)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/edc4c7b44f9842f5ba869f71b5d409d72/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3257.03 ((SQL17_RTM_QFE-CU).191116-0848)
@@ -55,7 +55,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU17 - 14.0.3238.1 - x64 (KB4515579)
 ``` powershell
 # SQL Server 2017 RTM CU17 - 14.0.3238.1 - x64 (KB4515579)
-$outputFolder = 'c:\sqlsyms\14.0.3238.1' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3238.1\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/5e50e02ad0cf43da8949c7caa26c49f92/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3238.01 ((SQLServer2017-CU14).190913-2228)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/fdb5ae5d994745f5b29bd9e5a44cfbac2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3238.01 ((SQLServer2017-CU14).190913-2228)
@@ -73,7 +73,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU16 - 14.0.3223.3 - x64 (KB4508218)
 ``` powershell
 # SQL Server 2017 RTM CU16 - 14.0.3223.3 - x64 (KB4508218)
-$outputFolder = 'c:\sqlsyms\14.0.3223.3' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3223.3\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/cc2cb01a74b84342bad196721c4b229a2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3223.03 ((SQLServer2017-CU14).190712-2335)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/b6830a8a29e746f7a9e334bbc16f73cd2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3223.03 ((SQLServer2017-CU14).190712-2335)
@@ -91,7 +91,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM Hotfix for CU15 - 14.0.3164.1 - x64 (4506633)
 ``` powershell
 # SQL Server 2017 RTM Hotfix for CU15 - 14.0.3164.1 - x64 (4506633)
-$outputFolder = 'c:\sqlsyms\14.0.3164.1' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3164.1\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/5f0e68f3162641ad8d035c501c0b697c2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3164.01 ((SQLServer2017-CU15-OD).190529-2332)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f90eacadd1904231a7dc6326c4ab53af2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3164.01 ((SQLServer2017-CU15-OD).190529-2332)
@@ -109,7 +109,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU15 - 14.0.3162.1 - x64 (KB4498951)
 ``` powershell
 # SQL Server 2017 RTM CU15 - 14.0.3162.1 - x64 (KB4498951)
-$outputFolder = 'c:\sqlsyms\14.0.3162.1' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3162.1\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/1dfc724617524d0b81e6c9bfe5a3fa922/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3162.01 ((SQLServer2017-CU14).190516-0147)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/5b6770d3a2954ad38fcf61d69b2406f62/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3162.01 ((SQLServer2017-CU14).190516-0147)
@@ -127,7 +127,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU14+GDR - 14.0.3103.1 - x64 (KB4494352)
 ``` powershell
 # SQL Server 2017 RTM CU14+GDR - 14.0.3103.1 - x64 (KB4494352)
-$outputFolder = 'c:\sqlsyms\14.0.3103.1' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3103.1\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3d4403b9c1644b51ae4e8518d6ce10852/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3103.01 ((SQLServer2017-CU14).190323-0508)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/dd1cd60ea219405ba26b3549a087d7cd2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3103.01 ((SQLServer2017-CU14).190323-0508)
@@ -145,7 +145,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU14 - 14.0.3076.1 - x64 (KB4484710)
 ``` powershell
 # SQL Server 2017 RTM CU14 - 14.0.3076.1 - x64 (KB4484710)
-$outputFolder = 'c:\sqlsyms\14.0.3076.1' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3076.1\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/9dc4b5b9129b4d90aca76c656a8a7cdb2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3076.01 ((SQLServer2017-CU14).190313-0159)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/12a634d42b0a466fa8892f030ec414cf2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3076.01 ((SQLServer2017-CU14).190313-0159)
@@ -163,7 +163,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU13 - 14.0.3048.4 - x64 (KB4466404)
 ``` powershell
 # SQL Server 2017 RTM CU13 - 14.0.3048.4 - x64 (KB4466404)
-$outputFolder = 'c:\sqlsyms\14.0.3048.4' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3048.4\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/db7d37e644684c76aca6244566f04ddb2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3048.04 ((SQLServer2017-CU13).181130-2004)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/deb451448a184a019d15fbecb4b3dbd42/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3048.04 ((SQLServer2017-CU13).181130-2004)
@@ -181,7 +181,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU12 - 14.0.3045.24 - x64 (KB4464082)
 ``` powershell
 # SQL Server 2017 RTM CU12 - 14.0.3045.24 - x64 (KB4464082)
-$outputFolder = 'c:\sqlsyms\14.0.3045.24' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3045.24\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/e1a278df9008417880471554645ffe0e2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3045.24 ((SQLServer2017-CU12).181019-0539)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/0f960e0b699d427db586034ed7b0fdef2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3045.24 ((SQLServer2017-CU12).181019-0539)
@@ -199,7 +199,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU11 - 14.0.3038.14 - x64 (KB4462262)
 ``` powershell
 # SQL Server 2017 RTM CU11 - 14.0.3038.14 - x64 (KB4462262)
-$outputFolder = 'c:\sqlsyms\14.0.3038.14' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3038.14\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/33fb5fb0d73a441090eb718412270dbd2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3038.14 ((SQLServer2017-CU11).180914-1944)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/c9ed01ded3264172a6a840a1510a9e082/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3038.14 ((SQLServer2017-CU11).180914-1944)
@@ -217,7 +217,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU10 - 14.0.3037.1 - x64 (KB4342123)
 ``` powershell
 # SQL Server 2017 RTM CU10 - 14.0.3037.1 - x64 (KB4342123)
-$outputFolder = 'c:\sqlsyms\14.0.3037.1' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3037.1\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/bd9f49c63360495684146dfce60449ca2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3037.01 ((SQLServer2017-CU10).180727-1609)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a7ac68d2a55042d4b014d983ca4dc5652/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3037.01 ((SQLServer2017-CU10).180727-1609)
@@ -235,7 +235,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU9 + GDR - 14.0.3035.2 - x64 (KB4293805)
 ``` powershell
 # SQL Server 2017 RTM CU9 + GDR - 14.0.3035.2 - x64 (KB4293805)
-$outputFolder = 'c:\sqlsyms\14.0.3035.2' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3035.2\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/2cd60104c58545f8930beb63ebc961542/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3035.02 ((SQLServer2017-CU9-GDR).180707-0051)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/0960eef2f5f74555a6bc0201f30b2dd32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3035.02 ((SQLServer2017-CU9-GDR).180707-0051)
@@ -253,7 +253,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU9 - 14.0.3030.27 - x64 (KB4341265)
 ``` powershell
 # SQL Server 2017 RTM CU9 - 14.0.3030.27 - x64 (KB4341265)
-$outputFolder = 'c:\sqlsyms\14.0.3030.27' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3030.27\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/66034bb7692f47b68d91508392748a702/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3030.27 ((SQLServer2017-CU9).180630-0026)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/cd0f72d319dd45b48226d59a0a4d1b942/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3030.27 ((SQLServer2017-CU9).180630-0026)
@@ -271,7 +271,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU8 - 14.0.3029.16 - x64 (KB4338363)
 ``` powershell
 # SQL Server 2017 RTM CU8 - 14.0.3029.16 - x64 (KB4338363)
-$outputFolder = 'c:\sqlsyms\14.0.3029.16' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3029.16\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/5525b238911a499ca15f316ab6c962822/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3029.16 ((SQLServer2017-CU8).180613-1911)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/1399d2afb4264c55b70e45f70f798bf22/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3029.16 ((SQLServer2017-CU8).180613-1911)
@@ -289,7 +289,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU7 - 14.0.3026.27 - x64 (KB4229789)
 ``` powershell
 # SQL Server 2017 RTM CU7 - 14.0.3026.27 - x64 (KB4229789)
-$outputFolder = 'c:\sqlsyms\14.0.3026.27' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3026.27\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/10da85787e1149a58e60e6c0b2c7a1552/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3026.27 ((SQLServer2017-CU7).180510-1901)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/65dcd0640108491a9e0de5ed8058f1fb2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3026.27 ((SQLServer2017-CU7).180510-1901)
@@ -307,7 +307,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU6 - 14.0.3025.34 - x64 (KB4101464)
 ``` powershell
 # SQL Server 2017 RTM CU6 - 14.0.3025.34 - x64 (KB4101464)
-$outputFolder = 'c:\sqlsyms\14.0.3025.34' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3025.34\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/a98a782c58784e29bbaa2c211b0f5c682/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3025.34 ((SQLServer2017-CU6).180410-0033)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f24aacbfad9e414285f7046d1d48d2be2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3025.34 ((SQLServer2017-CU6).180410-0033)
@@ -325,7 +325,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU5 - 14.0.3023.8 - x64 (KB4092643)
 ``` powershell
 # SQL Server 2017 RTM CU5 - 14.0.3023.8 - x64 (KB4092643)
-$outputFolder = 'c:\sqlsyms\14.0.3023.8' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3023.8\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/109e36e55c01403497cc5d50c579d8532/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3023.08 ((SQLServer2017-CU5).180302-2330)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/bddaac25fb1f426da61e50a94d7fc9ab2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3023.08 ((SQLServer2017-CU5).180302-2330)
@@ -343,7 +343,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU4 - 14.0.3022.28 - x64 (KB4056498)
 ``` powershell
 # SQL Server 2017 RTM CU4 - 14.0.3022.28 - x64 (KB4056498)
-$outputFolder = 'c:\sqlsyms\14.0.3022.28' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3022.28\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/57d7c3c8a5d0448e80136b24d0fff1c32/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3022.28 ((SQLServer2017-CU1).180209-2025)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/d579a66e0be244f4933f70d895ea0ca72/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3022.28 ((SQLServer2017-CU1).180209-2025)
@@ -361,7 +361,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU3 - 14.0.3015.40 - x64 (KB4052987)
 ``` powershell
 # SQL Server 2017 RTM CU3 - 14.0.3015.40 - x64 (KB4052987)
-$outputFolder = 'c:\sqlsyms\14.0.3015.40' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3015.40\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/fd63f54995484f9cada261048b448e362/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3015.40 ((SQLServer2017-CU1).171222-2334)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/8e5e48eb780a41c496ec3aff3e0470dd2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3015.40 ((SQLServer2017-CU1).171222-2334)
@@ -379,7 +379,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU2 - 14.0.3008.27 - x64 (KB4052574)
 ``` powershell
 # SQL Server 2017 RTM CU2 - 14.0.3008.27 - x64 (KB4052574)
-$outputFolder = 'c:\sqlsyms\14.0.3008.27' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3008.27\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3138403f1ce44cc1969afc40973749f12/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f1a833a2d2c34202b7302121de112bd32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
@@ -397,7 +397,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM CU1 - 14.0.3006.16 - x64 (KB4038634)
 ``` powershell
 # SQL Server 2017 RTM CU1 - 14.0.3006.16 - x64 (KB4038634)
-$outputFolder = 'c:\sqlsyms\14.0.3006.16' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3006.16\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/87eba05ec89242d9927509fa7cd4df222/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e801003d9d0e480aaf2a9961f14722be2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
@@ -415,7 +415,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM GDR - 14.0.2014.14 - x64 (KB4494351)
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2014.14 - x64 (KB4494351)
-$outputFolder = 'c:\sqlsyms\14.0.2014.14' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2014.14\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3b83b1a537f04ab3a16e88432d682bcb2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.2014.14 ((SQL17_RTM_GDR).190405-1545)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/d72fae04d4364d2f9fddc737646f1baa2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.2014.14 ((SQL17_RTM_GDR).190405-1545)
@@ -433,7 +433,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM GDR - 14.0.2002.14 - x64 (KB4293803)
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2002.14 - x64 (KB4293803)
-$outputFolder = 'c:\sqlsyms\14.0.2002.14' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2002.14\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/eede151a1fe14c888e12bd2cd18499342/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.2002.14 ((SQL17_RTM_GDR).180721-1410)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/1365eb638bb547fb8dda02460ccb1db32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.2002.14 ((SQL17_RTM_GDR).180721-1410)
@@ -451,7 +451,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM GDR - 14.0.2000.63 - x64 (KB4057122)
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2000.63 - x64 (KB4057122)
-$outputFolder = 'c:\sqlsyms\14.0.2000.63' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2000.63\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/48cf4690e5f34376afb5a53a8f8ab45d2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.2000.63 ((SQL17_RTM_GDR).171222-2325)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/efc35e061a2a4daf97ee2bac1f6a96302/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.2000.63 ((SQL17_RTM_GDR).171222-2325)
@@ -469,7 +469,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2017 RTM RTM - 14.0.1000.169 - x64 (NA)
 ``` powershell
 # SQL Server 2017 RTM RTM - 14.0.1000.169 - x64 (NA)
-$outputFolder = 'c:\sqlsyms\14.0.1000.169' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.1000.169\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3cbcf6039e774ef7b3216ad46ed66e162/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.1000.169 ((SQLServer).170822-2340)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f188529c1026441ea07ad838452c34832/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.1000.169 ((SQLServer).170822-2340)

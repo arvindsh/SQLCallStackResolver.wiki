@@ -1,7 +1,7 @@
 # SQL Server 2019 RTM CU4 - 15.0.4033.1 - x64 (KB4548597)
 ``` powershell
 # SQL Server 2019 RTM CU4 - 15.0.4033.1 - x64 (KB4548597)
-$outputFolder = 'c:\sqlsyms\15.0.4033.1' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.4033.1\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/a17ffc040bf74b9da5f1c2f8bee3b0ae2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.4033.01 ((SQLServer2019-CU4).200314-2237)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/007d639428594ba6b418a4031001af3c2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.4033.01 ((SQLServer2019-CU4).200314-2237)
@@ -19,7 +19,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 RTM CU3 - 15.0.4023.6 - x64 (KB4538853)
 ``` powershell
 # SQL Server 2019 RTM CU3 - 15.0.4023.6 - x64 (KB4538853)
-$outputFolder = 'c:\sqlsyms\15.0.4023.6' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.4023.6\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/1f99f28740354638ab808a14641af26a2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.4023.06 ((SQLServer2019-CU3).200304-0805)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/7ec066594c274590ad0e4284ecbb7e7b2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.4023.06 ((SQLServer2019-CU3).200304-0805)
@@ -37,7 +37,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 RTM CU2 - 15.0.4013.40 - x64 (KB4536075)
 ``` powershell
 # SQL Server 2019 RTM CU2 - 15.0.4013.40 - x64 (KB4536075)
-$outputFolder = 'c:\sqlsyms\15.0.4013.40' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.4013.40\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/db2c3b3cd98041eebe71f258bb783cf52/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.4013.40 ((SQLServer2019-CU2).200204-0018)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/79cc12f37c694a4cb246d9ff1006f48a2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.4013.40 ((SQLServer2019-CU2).200204-0018)
@@ -55,7 +55,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 RTM CU1 - 15.0.4003.23 - x64 (KB4527376)
 ``` powershell
 # SQL Server 2019 RTM CU1 - 15.0.4003.23 - x64 (KB4527376)
-$outputFolder = 'c:\sqlsyms\15.0.4003.23' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.4003.23\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/1c28d53f4ce34500a0824edf754bb3182/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.4003.23 ((SQL19_RTM_QFE-OD).191206-2237)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/725357d7267b4fcb8bed1520f7638ae52/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.4003.23 ((SQL19_RTM_QFE-OD).191206-2237)
@@ -73,7 +73,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 RTM Servicing Update (GDR1) - 15.0.2070.41 - x64 (KB4517790)
 ``` powershell
 # SQL Server 2019 RTM Servicing Update (GDR1) - 15.0.2070.41 - x64 (KB4517790)
-$outputFolder = 'c:\sqlsyms\15.0.2070.41' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.2070.41\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/35fa14a3b9874a72a017fadba93e24b12/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.2070.41 ((SQLServer).191029-0237)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/1535e7976f0a431baf2704de5f2e5fdc2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.2070.41 ((SQLServer).191029-0237)
@@ -91,7 +91,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 RTM RTM - 15.0.2000.5 - x64 (Nov 2019)
 ``` powershell
 # SQL Server 2019 RTM RTM - 15.0.2000.5 - x64 (Nov 2019)
-$outputFolder = 'c:\sqlsyms\15.0.2000.5' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.2000.5\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/a32ecbddb336439994cc1bf8ca5612052/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.2000.05 ((SQLServer).190924-2033)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/c451d01cb0d142afb1e497def47bd4b32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.2000.05 ((SQLServer).190924-2033)
@@ -109,7 +109,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 RC RC1 - 15.0.1900.25 - x64 (Aug 2019)
 ``` powershell
 # SQL Server 2019 RC RC1 - 15.0.1900.25 - x64 (Aug 2019)
-$outputFolder = 'c:\sqlsyms\15.0.1900.25' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1900.25\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/807730dc54d8486cbb301034d5c8e8d42/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.1900.25 ((SQLServer).190816-2101)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/df94c4b01e8b47a7aab9cc2c24b425bb2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.1900.25 ((SQLServer).190816-2101)
@@ -127,7 +127,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP 3.2 - 15.0.1800.32 - x64 (Jul 2019)
 ``` powershell
 # SQL Server 2019 CTP CTP 3.2 - 15.0.1800.32 - x64 (Jul 2019)
-$outputFolder = 'c:\sqlsyms\15.0.1800.32' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1800.32\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/9c623f4336c24e489fd8dd3998f34cc02/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.1800.32 ((SQLServer).190718-0401)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e705bad3292c47e4b4d6963b8e559a1d2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.1800.32 ((SQLServer).190718-0401)
@@ -145,7 +145,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP3.1 - 15.0.1700.37 - x64 (Jun 2019)
 ``` powershell
 # SQL Server 2019 CTP CTP3.1 - 15.0.1700.37 - x64 (Jun 2019)
-$outputFolder = 'c:\sqlsyms\15.0.1700.37' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1700.37\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/9e557f85f9224d708abf2f557c7456e62/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.1700.37 ((SQLServer).190619-1757)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/9af9b26e3fea49f1bd5b5367174bd9242/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.1700.37 ((SQLServer).190619-1757)
@@ -163,7 +163,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP3.0 - 15.0.1600.8 - x64 (May 2019)
 ``` powershell
 # SQL Server 2019 CTP CTP3.0 - 15.0.1600.8 - x64 (May 2019)
-$outputFolder = 'c:\sqlsyms\15.0.1600.8' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1600.8\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/8be214152c184afcaa324365f9c1a3b52/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/6bf39a278a27415e9aabfdb240d9ca612/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.1600.08 ((SQLServer).190517-0718)
@@ -181,7 +181,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP2.5 - 15.0.1500.28 - x64 (April 2019)
 ``` powershell
 # SQL Server 2019 CTP CTP2.5 - 15.0.1500.28 - x64 (April 2019)
-$outputFolder = 'c:\sqlsyms\15.0.1500.28' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1500.28\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/de490193e66048d4b8f93980b36f5cec2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.1500.28 ((SQLServer).190415-2131)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/222c7b12b2d34c709a092e59249e541a2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.1500.28 ((SQLServer).190415-2131)
@@ -199,7 +199,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP2.4 - 15.0.1400.75 - x64 (March 2019)
 ``` powershell
 # SQL Server 2019 CTP CTP2.4 - 15.0.1400.75 - x64 (March 2019)
-$outputFolder = 'c:\sqlsyms\15.0.1400.75' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1400.75\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/19d870c6afaa43c9b925ace5a6c841d92/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.1400.75 ((SQLServer).190316-1802)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a3a47799b1b64d928b721a14d2caa7252/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.1400.75 ((SQLServer).190316-1802)
@@ -217,7 +217,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP2.3 - 15.0.1300.359 - x64 (Feb 2019)
 ``` powershell
 # SQL Server 2019 CTP CTP2.3 - 15.0.1300.359 - x64 (Feb 2019)
-$outputFolder = 'c:\sqlsyms\15.0.1300.359' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1300.359\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/8d76a19c14344ec387a897611b8b8b882/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2019.0150.1300.359 ((SQLServer).190216-0730)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a3f62ef419b64a8c973a24150ba095b22/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2019.0150.1300.359 ((SQLServer).190216-0730)
@@ -235,7 +235,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP2.2 - 15.0.1200.24 - x64 (Dec 2018)
 ``` powershell
 # SQL Server 2019 CTP CTP2.2 - 15.0.1200.24 - x64 (Dec 2018)
-$outputFolder = 'c:\sqlsyms\15.0.1200.24' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1200.24\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/2c606b4367a4429c992d5ca42512c7282/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2018.0150.1200.24 ((SQLServer).181205-2233)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a67be7179bab4e30bc9e9b2bf0a0259a2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2018.0150.1200.24 ((SQLServer).181205-2233)
@@ -253,7 +253,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP2.1 - 15.0.1100.94 - x64 (Nov 2018)
 ``` powershell
 # SQL Server 2019 CTP CTP2.1 - 15.0.1100.94 - x64 (Nov 2018)
-$outputFolder = 'c:\sqlsyms\15.0.1100.94' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1100.94\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/2396a09ad02847069a2932edada5013f2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2018.0150.1100.94 ((SQLServer).181101-2034)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/2a859b14f55a49b18757dae8a9d431b02/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2018.0150.1100.94 ((SQLServer).181101-2034)
@@ -271,7 +271,7 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb
 # SQL Server 2019 CTP CTP2.0 - 15.0.1000.34 - x64 (Oct 2018)
 ``` powershell
 # SQL Server 2019 CTP CTP2.0 - 15.0.1000.34 - x64 (Oct 2018)
-$outputFolder = 'c:\sqlsyms\15.0.1000.34' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\15.0.1000.34\x64' # <<change this output folder if needed>>'
 mkdir -f $outputFolder
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/1fb52db46791403f80a736a3a2892d872/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2018.0150.1000.34 ((SQLServer).180918-0824)
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/dbb1be06cf8f47fab0354ab426dc85b82/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2018.0150.1000.34 ((SQLServer).180918-0824)
