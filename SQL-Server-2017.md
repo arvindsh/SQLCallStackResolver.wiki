@@ -88,6 +88,24 @@ Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/3b
 Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/238777599d2342ada234a90d46ae10cd2/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" # File version 2017.0140.3223.03 ((SQLServer2017-CU14).190712-2335)
 ```
 
+# SQL Server 2017 RTM CU15+GDR - 14.0.3192.2 - x64 (KB4505225)
+``` powershell
+# SQL Server 2017 RTM CU15+GDR - 14.0.3192.2 - x64 (KB4505225)
+$outputFolder = 'c:\sqlsyms\14.0.3192.2\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/122fc135abf24465ba9e6be0a6274eb32/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/207221dfd01a4ecda2e45a5be4afa8342/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/7f9c184f5b2944cc8c1bdba07670f8412/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/9559bc0f3b5e4cef8a84ce08601fe3df2/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/24b12b3f43be4a27a4139c39849ef5e33/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/efd30261c88042a2a49e19b21f90ef002/qds.pdb' -OutFile "$outputFolder\qds.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/cb6a1cd50b654d0a8474f4ed74255e6c1/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/139c16954bd04111a21c3d8e834e5ea41/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/e0243d6070c94969a2aabfc1c32fb0a61/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/439bff18122840658f0e9240ffda29301/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/107813d2dfe94332aec5cba570dfa4082/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
+```
+
 # SQL Server 2017 RTM Hotfix for CU15 - 14.0.3164.1 - x64 (4506633)
 ``` powershell
 # SQL Server 2017 RTM Hotfix for CU15 - 14.0.3164.1 - x64 (4506633)
