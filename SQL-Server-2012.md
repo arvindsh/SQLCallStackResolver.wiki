@@ -1,3 +1,37 @@
+# SQL Server 2012 SP4 GDR - Jan 2021 - 11.0.7507.2 - x64 (KB4583465)
+``` powershell
+# SQL Server 2012 SP4 GDR - Jan 2021 - 11.0.7507.2 - x64 (KB4583465)
+$outputFolder = 'c:\sqlsyms\11.0.7507.2\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/e86c04427d2447a28d5d1f607be905a92/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/9bbd4c64a8b64a1c90e70b3db143849c2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/7dc2a641c6804f3c8faa8db9b04b53e52/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\sqltses.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqltses.pdb/4e7e73207723495fb85f71982123a4c62/sqltses.pdb' -OutFile "$outputFolder\sqltses.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\SqlAccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlAccess.pdb/122ae1e8565941138d3b51d6f2da04f81/SqlAccess.pdb' -OutFile "$outputFolder\SqlAccess.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/d50e61510b714397b7916a671e97b6171/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/8564000184404763892ef79a4047d01e1/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/e3b001fa8da74dbb817d67082a00cf051/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/5efc1e194d7b40b7845660c52861afed1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/43e27fd6623645f4986adef7ef0ee1852/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
+```
+
+# SQL Server 2012 SP4 GDR - Jan 2021 - 11.0.7507.2 - x86 (KB4583465)
+``` powershell
+# SQL Server 2012 SP4 GDR - Jan 2021 - 11.0.7507.2 - x86 (KB4583465)
+$outputFolder = 'c:\sqlsyms\11.0.7507.2\x86' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/b5fa40a0d4044b4b965812b965f50a7d2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/54808f007a314c779f731d27e3f567be2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/7498998918a24e0cafaa6ae138ec24ab2/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\sqltses.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqltses.pdb/b86de41538d14ef48f0edb35495f3d4b2/sqltses.pdb' -OutFile "$outputFolder\sqltses.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\SqlAccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlAccess.pdb/361df850fa174c0781dfa4a2a87936231/SqlAccess.pdb' -OutFile "$outputFolder\SqlAccess.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/d567fd73394546c089a00575736ad0b51/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/cf625c35909b4bf2a154eb0dcb657e3a1/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/a38868ba37014e84bd27655fa72615391/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/f090c10304384f0db038978f971b8c0f1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/0ea6ea0404f941b89997eb373abdf7642/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
+```
+
 # SQL Server 2012 SP4 Security update - 11.0.7493.4 - x64 (4532098)
 ``` powershell
 # SQL Server 2012 SP4 Security update - 11.0.7493.4 - x64 (4532098)
