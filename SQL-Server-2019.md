@@ -1,3 +1,22 @@
+# SQL Server 2019 RTM CU10 - 15.0.4123.1 - x64 (KB5001090)
+``` powershell
+# SQL Server 2019 RTM CU10 - 15.0.4123.1 - x64 (KB5001090)
+$outputFolder = 'c:\sqlsyms\15.0.4123.1\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/91196a8f9e9d48f2902fcb47b666d19c2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/673fcd938f1443218e0ce3258e21049b2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/7e2c8773011943269920a93606bdb3eb2/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/4093850cff34497a9d20d177179fdac92/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/2d1c84ade29344598f2be098c06d5a381/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/b907088fb7204b7795c92d98700ab3842/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/3d2617ab9da749fb990f3ed768ec7d981/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/caf143d0cbcb461689ba17fe2e8ce3761/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/b4aed8bb819e4eee9dc74bb96ead63a41/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/508d55101b344220a96beef3241194461/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/f1548ba566124ecd8a02c1551e580bc82/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial150.pdb/bdab78fa7e544277b3586e78b14e0d6b1/SqlServerSpatial150.pdb' -OutFile "$outputFolder\SqlServerSpatial150.pdb" } # File version 2019.0150.4123.01 ((SQL19_RTM_QFE-CU).210323-0057)
+```
+
 # SQL Server 2019 RTM CU9 - 15.0.4102.2 - x64 (KB5000642)
 ``` powershell
 # SQL Server 2019 RTM CU9 - 15.0.4102.2 - x64 (KB5000642)

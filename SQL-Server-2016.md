@@ -1,3 +1,41 @@
+# SQL Server 2016 SP2 CU17 - 13.0.5888.11 - x64 (KB5001092)
+``` powershell
+# SQL Server 2016 SP2 CU17 - 13.0.5888.11 - x64 (KB5001092)
+$outputFolder = 'c:\sqlsyms\13.0.5888.11\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/251c9c424a4d4684a2b0cfb02114ede12/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/003e9767c6da41c3b8f0d9863bdff7372/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/6e5661752a9e452ebcbad30d13547fda2/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\sqltses.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqltses.pdb/9aca7962b4964a2eb926c41c0391e7c32/sqltses.pdb' -OutFile "$outputFolder\sqltses.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/8b34e68460df46b8a4f7b971bb9d17b82/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/1b3f6c4009a04a86abbc17d56ad00b8c2/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/0f75856c59c64c1598a201fa080a4c881/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/dc85a261ec7e41d895af5eb1350bce571/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/110b90fb7e044505aad1a0aeda11a8591/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/e491b3d4be68458db1b8780e87f376101/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/7751091fb3d6496fa6193560d0f33fa12/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial130.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial130.pdb/2684fa8e71534a3b8296fe31e47e54731/SqlServerSpatial130.pdb' -OutFile "$outputFolder\SqlServerSpatial130.pdb" } # File version 2015.0131.5888.11 ((SQL16_SP2_QFE-CU).210319-1924)
+```
+
+# SQL Server 2016 SP2 CU16 - 13.0.5882.1 - x64 (KB5000645)
+``` powershell
+# SQL Server 2016 SP2 CU16 - 13.0.5882.1 - x64 (KB5000645)
+$outputFolder = 'c:\sqlsyms\13.0.5882.1\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/37169319b95648a0b42ba2742ca692442/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f3909b750901421bb34ae2fda3cb47032/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/33c87c5c64b34818bd61c6cf392fd4422/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\sqltses.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqltses.pdb/b962f6d6ab0f428db4c996bdd66a056a2/sqltses.pdb' -OutFile "$outputFolder\sqltses.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/8ca57e47d28c4a019023e5a167b6e20c2/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/1e63269ee6b446af9591bda9ed662bf12/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/4ec0e1afcc984a08a523cacbe99139b11/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/ea12b85a4d3b49328f530fe4cc1eca141/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/ab97b528deac4ccba0a0e8db6c8ee6081/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/c175785c41e4462eaafb615bd42714c31/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/c676ca06bc0e4095a60253a454ff6d922/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial130.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial130.pdb/f64bbd09d0be4eb781088357f0f2f7401/SqlServerSpatial130.pdb' -OutFile "$outputFolder\SqlServerSpatial130.pdb" } # File version 2015.0131.5882.01 ((SQL16_SP2_QFE-CU).210125-2115)
+```
+
 # SQL Server 2016 SP2 CU15 + Security Update - 13.0.5865.1 - x64 (KB4583461)
 ``` powershell
 # SQL Server 2016 SP2 CU15 + Security Update - 13.0.5865.1 - x64 (KB4583461)
