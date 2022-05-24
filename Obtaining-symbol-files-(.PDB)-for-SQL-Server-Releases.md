@@ -5,6 +5,7 @@ This section contains PowerShell scripts which automate the download and extract
 - The script will automatically create the folder where the downloaded PDB files are stored.
 
 Please click on one of the links below depending on the major version of SQL Server that you are looking at:
+* [SQL Server 2022](SQL-Server-2022)
 * [SQL Server 2019](SQL-Server-2019)
 * [SQL Server 2017](SQL-Server-2017)
 * [SQL Server 2016](SQL-Server-2016)
