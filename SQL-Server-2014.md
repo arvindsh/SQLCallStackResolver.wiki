@@ -1,3 +1,38 @@
+# SQL Server 2014 SP3 CU4 + Jun 2022 GDR - 12.0.6439.10 - x64 (KB5014164)
+``` powershell
+# SQL Server 2014 SP3 CU4 + Jun 2022 GDR - 12.0.6439.10 - x64 (KB5014164)
+$outputFolder = 'c:\sqlsyms\12.0.6439.10\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/cfe1b8f6f5ca4a5c85142c57a61a48142/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/ee23e18976814176989554fe29b24f182/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/596b537a498c4a4c9e6a2248ad7aca8f2/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqltses.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqltses.pdb/83e7400b3fa54819af1781bc083d81102/sqltses.pdb' -OutFile "$outputFolder\sqltses.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/0cdf23724c554cacb7ae99b00bd908e12/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/e630860041de449795c83848f1e676202/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/69d2a4ae550440d8b336a6df367122c11/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/745dfd15737045e5a896c51c2b99f39e1/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/d2579a7d616443ea8146f568118975821/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/4b026cb8e8284072b504b9929555826f1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/dcefe4d79a2c4e8ca0d709f84927c7662/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial120.pdb/543499f3ed37467daaea81297b19f02f1/SqlServerSpatial120.pdb' -OutFile "$outputFolder\SqlServerSpatial120.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+```
+
+# SQL Server 2014 SP3 CU4 + Jun 2022 GDR - 12.0.6439.10 - x86 (KB5014164)
+``` powershell
+# SQL Server 2014 SP3 CU4 + Jun 2022 GDR - 12.0.6439.10 - x86 (KB5014164)
+$outputFolder = 'c:\sqlsyms\12.0.6439.10\x86' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/bc61af8fa0c046b88b0417be5e17244b1/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/b0c78c2296134b298b753d9717d5f9bf1/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/3002f350552e4b5089eaf535bfa910061/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/3e6bbd065a1b4c45bf37cab689e6fd6a1/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/da5c5a7f62ab4ba0b20795b3cddcb0732/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/f62aebf1caa84e1383135ae2f64bdfdd1/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/adefd100928943df9acf785e12dec40e1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/da6b4caae83d4012ac68824f6c54aedb1/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial120.pdb/e19dd96bea3149b68bd45c62d43372451/SqlServerSpatial120.pdb' -OutFile "$outputFolder\SqlServerSpatial120.pdb" } # File version 2014.0120.6439.10 ((SQL14_SP3_QFE-OD).220420-0222)
+```
+
 # SQL Server 2014 SP3 Security update for SQL Server 2014 SP3 CU4 - 12.0.6433.1 - x64 (KB4583462)
 ``` powershell
 # SQL Server 2014 SP3 Security update for SQL Server 2014 SP3 CU4 - 12.0.6433.1 - x64 (KB4583462)
@@ -206,6 +241,41 @@ if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://
 if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/6cc29ac330c64c0a97461b778a1ba63d1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2014.0120.6205.01 ((SQL14_SP3_QFE-CU).181130-0218)
 if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/64addefbdce84bdd97198a54d80939e71/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2014.0120.6205.01 ((SQL14_SP3_QFE-CU).181130-0218)
 if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial120.pdb/f2ce5950f43c4425b3518b7c348b96531/SqlServerSpatial120.pdb' -OutFile "$outputFolder\SqlServerSpatial120.pdb" } # File version 2014.0120.6205.01 ((SQL14_SP3_QFE-CU).181130-0218)
+```
+
+# SQL Server 2014 SP3 Jun 2022 GDR for SP3 - 12.0.6169.19 - x64 (KB5014165)
+``` powershell
+# SQL Server 2014 SP3 Jun 2022 GDR for SP3 - 12.0.6169.19 - x64 (KB5014165)
+$outputFolder = 'c:\sqlsyms\12.0.6169.19\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/b13872f856c641dea1ecfc322176e1842/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/6e22d9fd598c4291a04e37955d3a95292/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/e93511cf6afa405eb989f81f2a561b172/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqltses.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqltses.pdb/97497c63731b4b12bcab5a384474fc5c2/sqltses.pdb' -OutFile "$outputFolder\sqltses.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/9d5369bd9ff64519ae36672b80f9e28c2/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/308e8e8abcbc430abe9161b807057fd52/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/c0c6f93c54734e76a37b7d2084b2a68b1/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/41bb652b7bee471a8ae464faf316b32d1/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/79ce8b62480044f6ba4ce87d7fea30021/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/d020dd2f3dc04a28a512e22400c795e81/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/b87e61729728443b853eb312c20af65a2/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial120.pdb/417b618319794764bbf4acb538214f981/SqlServerSpatial120.pdb' -OutFile "$outputFolder\SqlServerSpatial120.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+```
+
+# SQL Server 2014 SP3 Jun 2022 GDR for SP3 - 12.0.6169.19 - x86 (KB5014165)
+``` powershell
+# SQL Server 2014 SP3 Jun 2022 GDR for SP3 - 12.0.6169.19 - x86 (KB5014165)
+$outputFolder = 'c:\sqlsyms\12.0.6169.19\x86' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/e5dd0f1f064e446eb746e5072c2f6c691/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/4610fe9f5fb64b49b4c08ea5514a0c1c1/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/9cadcb83c5ad4634909aabed97ab11ee1/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/e7ffca1b384e4bbab0168fc886af07041/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/a00ba660f6894085944b2b0da82683802/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/70fb46dcd63c4ee0af711b964bacf5f51/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/a25754d43cb04a2aaa8de85df6fdd38e1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/e47e2b07988c489f8e2bce81af2323c51/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial120.pdb/6aed9deb88e04a249ecf8838e4c6651e1/SqlServerSpatial120.pdb' -OutFile "$outputFolder\SqlServerSpatial120.pdb" } # File version 2014.0120.6169.19 ((SQL14_SP3_GDR).220421-1712)
 ```
 
 # SQL Server 2014 SP3 GDR - Jan 2021 - 12.0.6164.21 - x64 (KB4583463)
