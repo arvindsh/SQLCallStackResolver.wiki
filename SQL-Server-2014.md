@@ -1,4 +1,5 @@
 # SQL Server 2014 SP3 CU4 + Jun 2022 GDR - 12.0.6439.10 - x64 (KB5014164)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU4 + Jun 2022 GDR - 12.0.6439.10 - x64 (KB5014164)
 $outputFolder = 'c:\sqlsyms\12.0.6439.10\x64' # <<change this output folder if needed>>'
@@ -18,6 +19,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU4 + Jun 2022 GDR - 12.0.6439.10 - x86 (KB5014164)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU4 + Jun 2022 GDR - 12.0.6439.10 - x86 (KB5014164)
 $outputFolder = 'c:\sqlsyms\12.0.6439.10\x86' # <<change this output folder if needed>>'
@@ -34,6 +36,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 Security update for SQL Server 2014 SP3 CU4 - 12.0.6433.1 - x64 (KB4583462)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 Security update for SQL Server 2014 SP3 CU4 - 12.0.6433.1 - x64 (KB4583462)
 $outputFolder = 'c:\sqlsyms\12.0.6433.1\x64' # <<change this output folder if needed>>'
@@ -53,6 +56,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 Security update for SQL Server 2014 SP3 CU4 - 12.0.6433.1 - x86 (KB4583462)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 Security update for SQL Server 2014 SP3 CU4 - 12.0.6433.1 - x86 (KB4583462)
 $outputFolder = 'c:\sqlsyms\12.0.6433.1\x86' # <<change this output folder if needed>>'
@@ -69,6 +73,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 Security update - 12.0.6372.1 - x64 (KB4535288)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 Security update - 12.0.6372.1 - x64 (KB4535288)
 $outputFolder = 'c:\sqlsyms\12.0.6372.1\x64' # <<change this output folder if needed>>'
@@ -88,6 +93,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 Security update - 12.0.6372.1 - x86 (KB4535288)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 Security update - 12.0.6372.1 - x86 (KB4535288)
 $outputFolder = 'c:\sqlsyms\12.0.6372.1\x86' # <<change this output folder if needed>>'
@@ -104,6 +110,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU4 - 12.0.6329.1 - x64 (KB4500181)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU4 - 12.0.6329.1 - x64 (KB4500181)
 $outputFolder = 'c:\sqlsyms\12.0.6329.1\x64' # <<change this output folder if needed>>'
@@ -123,6 +130,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU4 - 12.0.6329.1 - x86 (KB4500181)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU4 - 12.0.6329.1 - x86 (KB4500181)
 $outputFolder = 'c:\sqlsyms\12.0.6329.1\x86' # <<change this output folder if needed>>'
@@ -139,6 +147,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU3 - 12.0.6259.0 - x64 (KB4491539)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU3 - 12.0.6259.0 - x64 (KB4491539)
 $outputFolder = 'c:\sqlsyms\12.0.6259.0\x64' # <<change this output folder if needed>>'
@@ -158,6 +167,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU3 - 12.0.6259.0 - x86 (KB4491539)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU3 - 12.0.6259.0 - x86 (KB4491539)
 $outputFolder = 'c:\sqlsyms\12.0.6259.0\x86' # <<change this output folder if needed>>'
@@ -174,6 +184,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU2 - 12.0.6214.1 - x64 (KB4482960)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU2 - 12.0.6214.1 - x64 (KB4482960)
 $outputFolder = 'c:\sqlsyms\12.0.6214.1\x64' # <<change this output folder if needed>>'
@@ -193,6 +204,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU2 - 12.0.6214.1 - x86 (KB4482960)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU2 - 12.0.6214.1 - x86 (KB4482960)
 $outputFolder = 'c:\sqlsyms\12.0.6214.1\x86' # <<change this output folder if needed>>'
@@ -209,6 +221,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU1 - 12.0.6205.1 - x64 (KB4470220)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU1 - 12.0.6205.1 - x64 (KB4470220)
 $outputFolder = 'c:\sqlsyms\12.0.6205.1\x64' # <<change this output folder if needed>>'
@@ -228,6 +241,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 CU1 - 12.0.6205.1 - x86 (KB4470220)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 CU1 - 12.0.6205.1 - x86 (KB4470220)
 $outputFolder = 'c:\sqlsyms\12.0.6205.1\x86' # <<change this output folder if needed>>'
@@ -244,6 +258,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 Jun 2022 GDR for SP3 - 12.0.6169.19 - x64 (KB5014165)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 Jun 2022 GDR for SP3 - 12.0.6169.19 - x64 (KB5014165)
 $outputFolder = 'c:\sqlsyms\12.0.6169.19\x64' # <<change this output folder if needed>>'
@@ -263,6 +278,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 Jun 2022 GDR for SP3 - 12.0.6169.19 - x86 (KB5014165)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 Jun 2022 GDR for SP3 - 12.0.6169.19 - x86 (KB5014165)
 $outputFolder = 'c:\sqlsyms\12.0.6169.19\x86' # <<change this output folder if needed>>'
@@ -279,6 +295,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 GDR - Jan 2021 - 12.0.6164.21 - x64 (KB4583463)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 GDR - Jan 2021 - 12.0.6164.21 - x64 (KB4583463)
 $outputFolder = 'c:\sqlsyms\12.0.6164.21\x64' # <<change this output folder if needed>>'
@@ -298,6 +315,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 GDR - Jan 2021 - 12.0.6164.21 - x86 (KB4583463)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 GDR - Jan 2021 - 12.0.6164.21 - x86 (KB4583463)
 $outputFolder = 'c:\sqlsyms\12.0.6164.21\x86' # <<change this output folder if needed>>'
@@ -314,6 +332,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 SP3 - 12.0.6024.0 - x64 (KB4022619)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 SP3 - 12.0.6024.0 - x64 (KB4022619)
 $outputFolder = 'c:\sqlsyms\12.0.6024.0\x64' # <<change this output folder if needed>>'
@@ -333,6 +352,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP3 SP3 - 12.0.6024.0 - x86 (KB4022619)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP3 SP3 - 12.0.6024.0 - x86 (KB4022619)
 $outputFolder = 'c:\sqlsyms\12.0.6024.0\x86' # <<change this output folder if needed>>'
@@ -349,6 +369,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU18 - 12.0.5687.1 - x64 (KB4500180)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU18 - 12.0.5687.1 - x64 (KB4500180)
 $outputFolder = 'c:\sqlsyms\12.0.5687.1\x64' # <<change this output folder if needed>>'
@@ -368,6 +389,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU18 - 12.0.5687.1 - x86 (KB4500180)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU18 - 12.0.5687.1 - x86 (KB4500180)
 $outputFolder = 'c:\sqlsyms\12.0.5687.1\x86' # <<change this output folder if needed>>'
@@ -384,6 +406,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU17 - 12.0.5632.1 - x64 (KB4491540)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU17 - 12.0.5632.1 - x64 (KB4491540)
 $outputFolder = 'c:\sqlsyms\12.0.5632.1\x64' # <<change this output folder if needed>>'
@@ -403,6 +426,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU17 - 12.0.5632.1 - x86 (KB4491540)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU17 - 12.0.5632.1 - x86 (KB4491540)
 $outputFolder = 'c:\sqlsyms\12.0.5632.1\x86' # <<change this output folder if needed>>'
@@ -419,6 +443,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU16 - 12.0.5626.1 - x64 (KB4482967)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU16 - 12.0.5626.1 - x64 (KB4482967)
 $outputFolder = 'c:\sqlsyms\12.0.5626.1\x64' # <<change this output folder if needed>>'
@@ -438,6 +463,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU16 - 12.0.5626.1 - x86 (KB4482967)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU16 - 12.0.5626.1 - x86 (KB4482967)
 $outputFolder = 'c:\sqlsyms\12.0.5626.1\x86' # <<change this output folder if needed>>'
@@ -454,6 +480,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU15 - 12.0.5605.1 - x64 (KB4469137)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU15 - 12.0.5605.1 - x64 (KB4469137)
 $outputFolder = 'c:\sqlsyms\12.0.5605.1\x64' # <<change this output folder if needed>>'
@@ -473,6 +500,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU15 - 12.0.5605.1 - x86 (KB4469137)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU15 - 12.0.5605.1 - x86 (KB4469137)
 $outputFolder = 'c:\sqlsyms\12.0.5605.1\x86' # <<change this output folder if needed>>'
@@ -489,6 +517,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU14 - 12.0.5600.1 - x64 (KB4459860)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU14 - 12.0.5600.1 - x64 (KB4459860)
 $outputFolder = 'c:\sqlsyms\12.0.5600.1\x64' # <<change this output folder if needed>>'
@@ -508,6 +537,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU14 - 12.0.5600.1 - x86 (KB4459860)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU14 - 12.0.5600.1 - x86 (KB4459860)
 $outputFolder = 'c:\sqlsyms\12.0.5600.1\x86' # <<change this output folder if needed>>'
@@ -524,6 +554,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU13 - 12.0.5590.1 - x64 (KB4456287)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU13 - 12.0.5590.1 - x64 (KB4456287)
 $outputFolder = 'c:\sqlsyms\12.0.5590.1\x64' # <<change this output folder if needed>>'
@@ -543,6 +574,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU13 - 12.0.5590.1 - x86 (KB4456287)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU13 - 12.0.5590.1 - x86 (KB4456287)
 $outputFolder = 'c:\sqlsyms\12.0.5590.1\x86' # <<change this output folder if needed>>'
@@ -559,6 +591,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU12 - 12.0.5589.7 - x64 (KB4130489)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU12 - 12.0.5589.7 - x64 (KB4130489)
 $outputFolder = 'c:\sqlsyms\12.0.5589.7\x64' # <<change this output folder if needed>>'
@@ -578,6 +611,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU12 - 12.0.5589.7 - x86 (KB4130489)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU12 - 12.0.5589.7 - x86 (KB4130489)
 $outputFolder = 'c:\sqlsyms\12.0.5589.7\x86' # <<change this output folder if needed>>'
@@ -594,6 +628,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU11 - 12.0.5579.0 - x64 (KB4077063)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU11 - 12.0.5579.0 - x64 (KB4077063)
 $outputFolder = 'c:\sqlsyms\12.0.5579.0\x64' # <<change this output folder if needed>>'
@@ -613,6 +648,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU11 - 12.0.5579.0 - x86 (KB4077063)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU11 - 12.0.5579.0 - x86 (KB4077063)
 $outputFolder = 'c:\sqlsyms\12.0.5579.0\x86' # <<change this output folder if needed>>'
@@ -629,6 +665,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU10 - 12.0.5571.0 - x64 (KB4052725)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU10 - 12.0.5571.0 - x64 (KB4052725)
 $outputFolder = 'c:\sqlsyms\12.0.5571.0\x64' # <<change this output folder if needed>>'
@@ -648,6 +685,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU10 - 12.0.5571.0 - x86 (KB4052725)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU10 - 12.0.5571.0 - x86 (KB4052725)
 $outputFolder = 'c:\sqlsyms\12.0.5571.0\x86' # <<change this output folder if needed>>'
@@ -664,6 +702,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU9 - 12.0.5563.0 - x64 (KB4055557)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU9 - 12.0.5563.0 - x64 (KB4055557)
 $outputFolder = 'c:\sqlsyms\12.0.5563.0\x64' # <<change this output folder if needed>>'
@@ -683,6 +722,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU9 - 12.0.5563.0 - x86 (KB4055557)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU9 - 12.0.5563.0 - x86 (KB4055557)
 $outputFolder = 'c:\sqlsyms\12.0.5563.0\x86' # <<change this output folder if needed>>'
@@ -699,6 +739,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU8 - 12.0.5557.0 - x64 (KB4037356)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU8 - 12.0.5557.0 - x64 (KB4037356)
 $outputFolder = 'c:\sqlsyms\12.0.5557.0\x64' # <<change this output folder if needed>>'
@@ -718,6 +759,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU8 - 12.0.5557.0 - x86 (KB4037356)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU8 - 12.0.5557.0 - x86 (KB4037356)
 $outputFolder = 'c:\sqlsyms\12.0.5557.0\x86' # <<change this output folder if needed>>'
@@ -734,6 +776,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU5 - 12.0.5546.0 - x64 (KB4013098)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU5 - 12.0.5546.0 - x64 (KB4013098)
 $outputFolder = 'c:\sqlsyms\12.0.5546.0\x64' # <<change this output folder if needed>>'
@@ -753,6 +796,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU5 - 12.0.5546.0 - x86 (KB4013098)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU5 - 12.0.5546.0 - x86 (KB4013098)
 $outputFolder = 'c:\sqlsyms\12.0.5546.0\x86' # <<change this output folder if needed>>'
@@ -769,6 +813,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU4 - 12.0.5540.0 - x64 (KB4010394)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU4 - 12.0.5540.0 - x64 (KB4010394)
 $outputFolder = 'c:\sqlsyms\12.0.5540.0\x64' # <<change this output folder if needed>>'
@@ -788,6 +833,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU4 - 12.0.5540.0 - x86 (KB4010394)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU4 - 12.0.5540.0 - x86 (KB4010394)
 $outputFolder = 'c:\sqlsyms\12.0.5540.0\x86' # <<change this output folder if needed>>'
@@ -804,6 +850,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU3 - 12.0.5538.0 - x64 (KB3204388)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU3 - 12.0.5538.0 - x64 (KB3204388)
 $outputFolder = 'c:\sqlsyms\12.0.5538.0\x64' # <<change this output folder if needed>>'
@@ -823,6 +870,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU3 - 12.0.5538.0 - x86 (KB3204388)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU3 - 12.0.5538.0 - x86 (KB3204388)
 $outputFolder = 'c:\sqlsyms\12.0.5538.0\x86' # <<change this output folder if needed>>'
@@ -839,6 +887,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU2 - 12.0.5522.0 - x64 (KB3188778)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU2 - 12.0.5522.0 - x64 (KB3188778)
 $outputFolder = 'c:\sqlsyms\12.0.5522.0\x64' # <<change this output folder if needed>>'
@@ -858,6 +907,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU2 - 12.0.5522.0 - x86 (KB3188778)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU2 - 12.0.5522.0 - x86 (KB3188778)
 $outputFolder = 'c:\sqlsyms\12.0.5522.0\x86' # <<change this output folder if needed>>'
@@ -874,6 +924,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU1 - 12.0.5511.0 - x64 (KB3178925)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU1 - 12.0.5511.0 - x64 (KB3178925)
 $outputFolder = 'c:\sqlsyms\12.0.5511.0\x64' # <<change this output folder if needed>>'
@@ -893,6 +944,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 CU1 - 12.0.5511.0 - x86 (KB3178925)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 CU1 - 12.0.5511.0 - x86 (KB3178925)
 $outputFolder = 'c:\sqlsyms\12.0.5511.0\x86' # <<change this output folder if needed>>'
@@ -909,6 +961,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 SP2 - 12.0.5000.0 - x64 (KB3171021)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 SP2 - 12.0.5000.0 - x64 (KB3171021)
 $outputFolder = 'c:\sqlsyms\12.0.5000.0\x64' # <<change this output folder if needed>>'
@@ -928,6 +981,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP2 SP2 - 12.0.5000.0 - x86 (KB3171021)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP2 SP2 - 12.0.5000.0 - x86 (KB3171021)
 $outputFolder = 'c:\sqlsyms\12.0.5000.0\x86' # <<change this output folder if needed>>'
@@ -944,6 +998,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU13 - 12.0.4522.0 - x64 (KB4019099)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU13 - 12.0.4522.0 - x64 (KB4019099)
 $outputFolder = 'c:\sqlsyms\12.0.4522.0\x64' # <<change this output folder if needed>>'
@@ -962,6 +1017,7 @@ if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'htt
 ```
 
 # SQL Server 2014 SP1 CU13 - 12.0.4522.0 - x86 (KB4019099)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU13 - 12.0.4522.0 - x86 (KB4019099)
 $outputFolder = 'c:\sqlsyms\12.0.4522.0\x86' # <<change this output folder if needed>>'
@@ -977,6 +1033,7 @@ if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'htt
 ```
 
 # SQL Server 2014 SP1 Security update Aug 2017 - 12.0.4522.0 - x64 (KB4032542)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 Security update Aug 2017 - 12.0.4522.0 - x64 (KB4032542)
 $outputFolder = 'c:\sqlsyms\12.0.4522.0\x64' # <<change this output folder if needed>>'
@@ -995,6 +1052,7 @@ if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'htt
 ```
 
 # SQL Server 2014 SP1 Security update Aug 2017 - 12.0.4522.0 - x86 (KB4032542)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 Security update Aug 2017 - 12.0.4522.0 - x86 (KB4032542)
 $outputFolder = 'c:\sqlsyms\12.0.4522.0\x86' # <<change this output folder if needed>>'
@@ -1010,6 +1068,7 @@ if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'htt
 ```
 
 # SQL Server 2014 SP1 CU12 - 12.0.4511.0 - x64 (KB4017793)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU12 - 12.0.4511.0 - x64 (KB4017793)
 $outputFolder = 'c:\sqlsyms\12.0.4511.0\x64' # <<change this output folder if needed>>'
@@ -1029,6 +1088,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU12 - 12.0.4511.0 - x86 (KB4017793)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU12 - 12.0.4511.0 - x86 (KB4017793)
 $outputFolder = 'c:\sqlsyms\12.0.4511.0\x86' # <<change this output folder if needed>>'
@@ -1045,6 +1105,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU11 - 12.0.4502.0 - x64 (KB4010392)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU11 - 12.0.4502.0 - x64 (KB4010392)
 $outputFolder = 'c:\sqlsyms\12.0.4502.0\x64' # <<change this output folder if needed>>'
@@ -1064,6 +1125,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU11 - 12.0.4502.0 - x86 (KB4010392)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU11 - 12.0.4502.0 - x86 (KB4010392)
 $outputFolder = 'c:\sqlsyms\12.0.4502.0\x86' # <<change this output folder if needed>>'
@@ -1080,6 +1142,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU10 - 12.0.4491.0 - x64 (KB3204399)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU10 - 12.0.4491.0 - x64 (KB3204399)
 $outputFolder = 'c:\sqlsyms\12.0.4491.0\x64' # <<change this output folder if needed>>'
@@ -1099,6 +1162,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU10 - 12.0.4491.0 - x86 (KB3204399)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU10 - 12.0.4491.0 - x86 (KB3204399)
 $outputFolder = 'c:\sqlsyms\12.0.4491.0\x86' # <<change this output folder if needed>>'
@@ -1115,6 +1179,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU9 - 12.0.4474.0 - x64 (KB3186964)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU9 - 12.0.4474.0 - x64 (KB3186964)
 $outputFolder = 'c:\sqlsyms\12.0.4474.0\x64' # <<change this output folder if needed>>'
@@ -1134,6 +1199,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU9 - 12.0.4474.0 - x86 (KB3186964)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU9 - 12.0.4474.0 - x86 (KB3186964)
 $outputFolder = 'c:\sqlsyms\12.0.4474.0\x86' # <<change this output folder if needed>>'
@@ -1150,6 +1216,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU8 - 12.0.4468.0 - x64 (KB3174038)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU8 - 12.0.4468.0 - x64 (KB3174038)
 $outputFolder = 'c:\sqlsyms\12.0.4468.0\x64' # <<change this output folder if needed>>'
@@ -1169,6 +1236,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU8 - 12.0.4468.0 - x86 (KB3174038)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU8 - 12.0.4468.0 - x86 (KB3174038)
 $outputFolder = 'c:\sqlsyms\12.0.4468.0\x86' # <<change this output folder if needed>>'
@@ -1185,6 +1253,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU7 - 12.0.4459.0 - x64 (KB3162659)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU7 - 12.0.4459.0 - x64 (KB3162659)
 $outputFolder = 'c:\sqlsyms\12.0.4459.0\x64' # <<change this output folder if needed>>'
@@ -1204,6 +1273,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU7 - 12.0.4459.0 - x86 (KB3162659)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU7 - 12.0.4459.0 - x86 (KB3162659)
 $outputFolder = 'c:\sqlsyms\12.0.4459.0\x86' # <<change this output folder if needed>>'
@@ -1220,6 +1290,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU6 - 12.0.4457.0 - x64 (KB3167392)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU6 - 12.0.4457.0 - x64 (KB3167392)
 $outputFolder = 'c:\sqlsyms\12.0.4457.0\x64' # <<change this output folder if needed>>'
@@ -1239,6 +1310,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU6 - 12.0.4457.0 - x86 (KB3167392)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU6 - 12.0.4457.0 - x86 (KB3167392)
 $outputFolder = 'c:\sqlsyms\12.0.4457.0\x86' # <<change this output folder if needed>>'
@@ -1255,6 +1327,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU6 (Deprecated) - 12.0.4449.0 - x64 (KB3144524)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU6 (Deprecated) - 12.0.4449.0 - x64 (KB3144524)
 $outputFolder = 'c:\sqlsyms\12.0.4449.0\x64' # <<change this output folder if needed>>'
@@ -1274,6 +1347,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU6 (Deprecated) - 12.0.4449.0 - x86 (KB3144524)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU6 (Deprecated) - 12.0.4449.0 - x86 (KB3144524)
 $outputFolder = 'c:\sqlsyms\12.0.4449.0\x86' # <<change this output folder if needed>>'
@@ -1290,6 +1364,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU5 - 12.0.4439.1 - x64 (KB3130926)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU5 - 12.0.4439.1 - x64 (KB3130926)
 $outputFolder = 'c:\sqlsyms\12.0.4439.1\x64' # <<change this output folder if needed>>'
@@ -1309,6 +1384,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU5 - 12.0.4439.1 - x86 (KB3130926)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU5 - 12.0.4439.1 - x86 (KB3130926)
 $outputFolder = 'c:\sqlsyms\12.0.4439.1\x86' # <<change this output folder if needed>>'
@@ -1325,6 +1401,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU4 - 12.0.4436.0 - x64 (KB3106660)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU4 - 12.0.4436.0 - x64 (KB3106660)
 $outputFolder = 'c:\sqlsyms\12.0.4436.0\x64' # <<change this output folder if needed>>'
@@ -1344,6 +1421,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU4 - 12.0.4436.0 - x86 (KB3106660)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU4 - 12.0.4436.0 - x86 (KB3106660)
 $outputFolder = 'c:\sqlsyms\12.0.4436.0\x86' # <<change this output folder if needed>>'
@@ -1360,6 +1438,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU3 - 12.0.4427.24 - x64 (KB3094221)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU3 - 12.0.4427.24 - x64 (KB3094221)
 $outputFolder = 'c:\sqlsyms\12.0.4427.24\x64' # <<change this output folder if needed>>'
@@ -1379,6 +1458,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU3 - 12.0.4427.24 - x86 (KB3094221)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU3 - 12.0.4427.24 - x86 (KB3094221)
 $outputFolder = 'c:\sqlsyms\12.0.4427.24\x86' # <<change this output folder if needed>>'
@@ -1395,6 +1475,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU2 - 12.0.4422.0 - x64 (KB3075950)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU2 - 12.0.4422.0 - x64 (KB3075950)
 $outputFolder = 'c:\sqlsyms\12.0.4422.0\x64' # <<change this output folder if needed>>'
@@ -1414,6 +1495,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 CU2 - 12.0.4422.0 - x86 (KB3075950)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 CU2 - 12.0.4422.0 - x86 (KB3075950)
 $outputFolder = 'c:\sqlsyms\12.0.4422.0\x86' # <<change this output folder if needed>>'
@@ -1430,6 +1512,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 MS15-058: nonsecurity update - 12.0.4213.0 - x64 (KB3070446)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 MS15-058: nonsecurity update - 12.0.4213.0 - x64 (KB3070446)
 $outputFolder = 'c:\sqlsyms\12.0.4213.0\x64' # <<change this output folder if needed>>'
@@ -1449,6 +1532,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 MS15-058: nonsecurity update - 12.0.4213.0 - x86 (KB3070446)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 MS15-058: nonsecurity update - 12.0.4213.0 - x86 (KB3070446)
 $outputFolder = 'c:\sqlsyms\12.0.4213.0\x86' # <<change this output folder if needed>>'
@@ -1465,6 +1549,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 SP1 - 12.0.4100.1 - x64 (KB3058865)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 SP1 - 12.0.4100.1 - x64 (KB3058865)
 $outputFolder = 'c:\sqlsyms\12.0.4100.1\x64' # <<change this output folder if needed>>'
@@ -1484,6 +1569,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 SP1 SP1 - 12.0.4100.1 - x86 (KB3058865)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 SP1 SP1 - 12.0.4100.1 - x86 (KB3058865)
 $outputFolder = 'c:\sqlsyms\12.0.4100.1\x86' # <<change this output folder if needed>>'
@@ -1500,6 +1586,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU14 - 12.0.2569.0 - x64 (KB3158271)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU14 - 12.0.2569.0 - x64 (KB3158271)
 $outputFolder = 'c:\sqlsyms\12.0.2569.0\x64' # <<change this output folder if needed>>'
@@ -1519,6 +1606,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU14 - 12.0.2569.0 - x86 (KB3158271)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU14 - 12.0.2569.0 - x86 (KB3158271)
 $outputFolder = 'c:\sqlsyms\12.0.2569.0\x86' # <<change this output folder if needed>>'
@@ -1535,6 +1623,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU13 - 12.0.2568.0 - x64 (KB3144517)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU13 - 12.0.2568.0 - x64 (KB3144517)
 $outputFolder = 'c:\sqlsyms\12.0.2568.0\x64' # <<change this output folder if needed>>'
@@ -1554,6 +1643,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU13 - 12.0.2568.0 - x86 (KB3144517)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU13 - 12.0.2568.0 - x86 (KB3144517)
 $outputFolder = 'c:\sqlsyms\12.0.2568.0\x86' # <<change this output folder if needed>>'
@@ -1570,6 +1660,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU12 - 12.0.2564.0 - x64 (KB3130923)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU12 - 12.0.2564.0 - x64 (KB3130923)
 $outputFolder = 'c:\sqlsyms\12.0.2564.0\x64' # <<change this output folder if needed>>'
@@ -1589,6 +1680,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU12 - 12.0.2564.0 - x86 (KB3130923)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU12 - 12.0.2564.0 - x86 (KB3130923)
 $outputFolder = 'c:\sqlsyms\12.0.2564.0\x86' # <<change this output folder if needed>>'
@@ -1605,6 +1697,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU11 - 12.0.2560.0 - x64 (KB3106659)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU11 - 12.0.2560.0 - x64 (KB3106659)
 $outputFolder = 'c:\sqlsyms\12.0.2560.0\x64' # <<change this output folder if needed>>'
@@ -1624,6 +1717,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU11 - 12.0.2560.0 - x86 (KB3106659)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU11 - 12.0.2560.0 - x86 (KB3106659)
 $outputFolder = 'c:\sqlsyms\12.0.2560.0\x86' # <<change this output folder if needed>>'
@@ -1640,6 +1734,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU10 - 12.0.2556.4 - x64 (KB3094220)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU10 - 12.0.2556.4 - x64 (KB3094220)
 $outputFolder = 'c:\sqlsyms\12.0.2556.4\x64' # <<change this output folder if needed>>'
@@ -1659,6 +1754,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU10 - 12.0.2556.4 - x86 (KB3094220)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU10 - 12.0.2556.4 - x86 (KB3094220)
 $outputFolder = 'c:\sqlsyms\12.0.2556.4\x86' # <<change this output folder if needed>>'
@@ -1675,6 +1771,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU9 - 12.0.2553.0 - x64 (KB3075949)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU9 - 12.0.2553.0 - x64 (KB3075949)
 $outputFolder = 'c:\sqlsyms\12.0.2553.0\x64' # <<change this output folder if needed>>'
@@ -1694,6 +1791,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU9 - 12.0.2553.0 - x86 (KB3075949)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU9 - 12.0.2553.0 - x86 (KB3075949)
 $outputFolder = 'c:\sqlsyms\12.0.2553.0\x86' # <<change this output folder if needed>>'
@@ -1710,6 +1808,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU8 - 12.0.2546.0 - x64 (KB3067836)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU8 - 12.0.2546.0 - x64 (KB3067836)
 $outputFolder = 'c:\sqlsyms\12.0.2546.0\x64' # <<change this output folder if needed>>'
@@ -1729,6 +1828,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU8 - 12.0.2546.0 - x86 (KB3067836)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU8 - 12.0.2546.0 - x86 (KB3067836)
 $outputFolder = 'c:\sqlsyms\12.0.2546.0\x86' # <<change this output folder if needed>>'
@@ -1745,6 +1845,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU7 - 12.0.2495.0 - x64 (KB3046038)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU7 - 12.0.2495.0 - x64 (KB3046038)
 $outputFolder = 'c:\sqlsyms\12.0.2495.0\x64' # <<change this output folder if needed>>'
@@ -1764,6 +1865,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU7 - 12.0.2495.0 - x86 (KB3046038)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU7 - 12.0.2495.0 - x86 (KB3046038)
 $outputFolder = 'c:\sqlsyms\12.0.2495.0\x86' # <<change this output folder if needed>>'
@@ -1780,6 +1882,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU6 - 12.0.2480.0 - x64 (KB3031047)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU6 - 12.0.2480.0 - x64 (KB3031047)
 $outputFolder = 'c:\sqlsyms\12.0.2480.0\x64' # <<change this output folder if needed>>'
@@ -1799,6 +1902,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU6 - 12.0.2480.0 - x86 (KB3031047)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU6 - 12.0.2480.0 - x86 (KB3031047)
 $outputFolder = 'c:\sqlsyms\12.0.2480.0\x86' # <<change this output folder if needed>>'
@@ -1815,6 +1919,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU5 - 12.0.2456.0 - x64 (KB3011055)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU5 - 12.0.2456.0 - x64 (KB3011055)
 $outputFolder = 'c:\sqlsyms\12.0.2456.0\x64' # <<change this output folder if needed>>'
@@ -1834,6 +1939,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU5 - 12.0.2456.0 - x86 (KB3011055)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU5 - 12.0.2456.0 - x86 (KB3011055)
 $outputFolder = 'c:\sqlsyms\12.0.2456.0\x86' # <<change this output folder if needed>>'
@@ -1850,6 +1956,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU4 - 12.0.2430.0 - x64 (KB2999197)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU4 - 12.0.2430.0 - x64 (KB2999197)
 $outputFolder = 'c:\sqlsyms\12.0.2430.0\x64' # <<change this output folder if needed>>'
@@ -1869,6 +1976,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU4 - 12.0.2430.0 - x86 (KB2999197)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU4 - 12.0.2430.0 - x86 (KB2999197)
 $outputFolder = 'c:\sqlsyms\12.0.2430.0\x86' # <<change this output folder if needed>>'
@@ -1885,6 +1993,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU3 - 12.0.2402.0 - x64 (KB2984923)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU3 - 12.0.2402.0 - x64 (KB2984923)
 $outputFolder = 'c:\sqlsyms\12.0.2402.0\x64' # <<change this output folder if needed>>'
@@ -1904,6 +2013,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU3 - 12.0.2402.0 - x86 (KB2984923)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU3 - 12.0.2402.0 - x86 (KB2984923)
 $outputFolder = 'c:\sqlsyms\12.0.2402.0\x86' # <<change this output folder if needed>>'
@@ -1920,6 +2030,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU2 - 12.0.2370.0 - x64 (KB2967546)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU2 - 12.0.2370.0 - x64 (KB2967546)
 $outputFolder = 'c:\sqlsyms\12.0.2370.0\x64' # <<change this output folder if needed>>'
@@ -1939,6 +2050,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU2 - 12.0.2370.0 - x86 (KB2967546)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU2 - 12.0.2370.0 - x86 (KB2967546)
 $outputFolder = 'c:\sqlsyms\12.0.2370.0\x86' # <<change this output folder if needed>>'
@@ -1955,6 +2067,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU1 - 12.0.2342.0 - x64 (KB2931693)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU1 - 12.0.2342.0 - x64 (KB2931693)
 $outputFolder = 'c:\sqlsyms\12.0.2342.0\x64' # <<change this output folder if needed>>'
@@ -1974,6 +2087,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial120.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2014 RTM CU1 - 12.0.2342.0 - x86 (KB2931693)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2014 RTM CU1 - 12.0.2342.0 - x86 (KB2931693)
 $outputFolder = 'c:\sqlsyms\12.0.2342.0\x86' # <<change this output folder if needed>>'

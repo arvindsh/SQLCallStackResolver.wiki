@@ -1,4 +1,5 @@
 # SQL Server 2017 RTM CU30 - 14.0.3451.2 - x64 (KB5013756)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU30 - 14.0.3451.2 - x64 (KB5013756)
 $outputFolder = 'c:\sqlsyms\14.0.3451.2\x64' # <<change this output folder if needed>>'
@@ -18,6 +19,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU29 + Jun 2022 GDR - 14.0.3445.2 - x64 (KB5014553)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU29 + Jun 2022 GDR - 14.0.3445.2 - x64 (KB5014553)
 $outputFolder = 'c:\sqlsyms\14.0.3445.2\x64' # <<change this output folder if needed>>'
@@ -37,6 +39,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU29 - 14.0.3436.1 - x64 (KB5010786)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU29 - 14.0.3436.1 - x64 (KB5010786)
 $outputFolder = 'c:\sqlsyms\14.0.3436.1\x64' # <<change this output folder if needed>>'
@@ -56,6 +59,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU28 - 14.0.3430.2 - x64 (KB5008084)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU28 - 14.0.3430.2 - x64 (KB5008084)
 $outputFolder = 'c:\sqlsyms\14.0.3430.2\x64' # <<change this output folder if needed>>'
@@ -75,6 +79,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU27 - 14.0.3421.10 - x64 (KB5006944)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU27 - 14.0.3421.10 - x64 (KB5006944)
 $outputFolder = 'c:\sqlsyms\14.0.3421.10\x64' # <<change this output folder if needed>>'
@@ -94,6 +99,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU26 - 14.0.3411.3 - x64 (KB5005226)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU26 - 14.0.3411.3 - x64 (KB5005226)
 $outputFolder = 'c:\sqlsyms\14.0.3411.3\x64' # <<change this output folder if needed>>'
@@ -113,6 +119,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU25 - 14.0.3401.7 - x64 (KB5003830)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU25 - 14.0.3401.7 - x64 (KB5003830)
 $outputFolder = 'c:\sqlsyms\14.0.3401.7\x64' # <<change this output folder if needed>>'
@@ -132,6 +139,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU24 - 14.0.3391.2 - x64 (KB5001228)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU24 - 14.0.3391.2 - x64 (KB5001228)
 $outputFolder = 'c:\sqlsyms\14.0.3391.2\x64' # <<change this output folder if needed>>'
@@ -151,6 +159,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU23 - 14.0.3381.3 - x64 (KB5000685)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU23 - 14.0.3381.3 - x64 (KB5000685)
 $outputFolder = 'c:\sqlsyms\14.0.3381.3\x64' # <<change this output folder if needed>>'
@@ -170,6 +179,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU22+Jan 2021 GDR - 14.0.3370.1 - x64 (KB4583457)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU22+Jan 2021 GDR - 14.0.3370.1 - x64 (KB4583457)
 $outputFolder = 'c:\sqlsyms\14.0.3370.1\x64' # <<change this output folder if needed>>'
@@ -189,6 +199,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU22 - 14.0.3356.20 - x64 (KB4577467)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU22 - 14.0.3356.20 - x64 (KB4577467)
 $outputFolder = 'c:\sqlsyms\14.0.3356.20\x64' # <<change this output folder if needed>>'
@@ -208,6 +219,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU21 - 14.0.3335.7 - x64 (KB4557397)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU21 - 14.0.3335.7 - x64 (KB4557397)
 $outputFolder = 'c:\sqlsyms\14.0.3335.7\x64' # <<change this output folder if needed>>'
@@ -227,6 +239,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU20 - 14.0.3294.2 - x64 (KB4541283)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU20 - 14.0.3294.2 - x64 (KB4541283)
 $outputFolder = 'c:\sqlsyms\14.0.3294.2\x64' # <<change this output folder if needed>>'
@@ -246,6 +259,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU19 - 14.0.3281.6 - x64 (KB4535007)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU19 - 14.0.3281.6 - x64 (KB4535007)
 $outputFolder = 'c:\sqlsyms\14.0.3281.6\x64' # <<change this output folder if needed>>'
@@ -265,6 +279,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU18 - 14.0.3257.3 - x64 (KB4527377)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU18 - 14.0.3257.3 - x64 (KB4527377)
 $outputFolder = 'c:\sqlsyms\14.0.3257.3\x64' # <<change this output folder if needed>>'
@@ -284,6 +299,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU17 - 14.0.3238.1 - x64 (KB4515579)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU17 - 14.0.3238.1 - x64 (KB4515579)
 $outputFolder = 'c:\sqlsyms\14.0.3238.1\x64' # <<change this output folder if needed>>'
@@ -303,6 +319,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU16 - 14.0.3223.3 - x64 (KB4508218)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU16 - 14.0.3223.3 - x64 (KB4508218)
 $outputFolder = 'c:\sqlsyms\14.0.3223.3\x64' # <<change this output folder if needed>>'
@@ -322,6 +339,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU15+GDR - 14.0.3192.2 - x64 (KB4505225)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU15+GDR - 14.0.3192.2 - x64 (KB4505225)
 $outputFolder = 'c:\sqlsyms\14.0.3192.2\x64' # <<change this output folder if needed>>'
@@ -341,6 +359,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM Hotfix for CU15 - 14.0.3164.1 - x64 (4506633)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM Hotfix for CU15 - 14.0.3164.1 - x64 (4506633)
 $outputFolder = 'c:\sqlsyms\14.0.3164.1\x64' # <<change this output folder if needed>>'
@@ -360,6 +379,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU15 - 14.0.3162.1 - x64 (KB4498951)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU15 - 14.0.3162.1 - x64 (KB4498951)
 $outputFolder = 'c:\sqlsyms\14.0.3162.1\x64' # <<change this output folder if needed>>'
@@ -379,6 +399,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU14+GDR - 14.0.3103.1 - x64 (KB4494352)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU14+GDR - 14.0.3103.1 - x64 (KB4494352)
 $outputFolder = 'c:\sqlsyms\14.0.3103.1\x64' # <<change this output folder if needed>>'
@@ -398,6 +419,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU14 - 14.0.3076.1 - x64 (KB4484710)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU14 - 14.0.3076.1 - x64 (KB4484710)
 $outputFolder = 'c:\sqlsyms\14.0.3076.1\x64' # <<change this output folder if needed>>'
@@ -417,6 +439,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU13 - 14.0.3048.4 - x64 (KB4466404)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU13 - 14.0.3048.4 - x64 (KB4466404)
 $outputFolder = 'c:\sqlsyms\14.0.3048.4\x64' # <<change this output folder if needed>>'
@@ -436,6 +459,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU12 - 14.0.3045.24 - x64 (KB4464082)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU12 - 14.0.3045.24 - x64 (KB4464082)
 $outputFolder = 'c:\sqlsyms\14.0.3045.24\x64' # <<change this output folder if needed>>'
@@ -455,6 +479,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU11 - 14.0.3038.14 - x64 (KB4462262)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU11 - 14.0.3038.14 - x64 (KB4462262)
 $outputFolder = 'c:\sqlsyms\14.0.3038.14\x64' # <<change this output folder if needed>>'
@@ -474,6 +499,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU10 - 14.0.3037.1 - x64 (KB4342123)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU10 - 14.0.3037.1 - x64 (KB4342123)
 $outputFolder = 'c:\sqlsyms\14.0.3037.1\x64' # <<change this output folder if needed>>'
@@ -493,6 +519,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU9 + GDR - 14.0.3035.2 - x64 (KB4293805)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU9 + GDR - 14.0.3035.2 - x64 (KB4293805)
 $outputFolder = 'c:\sqlsyms\14.0.3035.2\x64' # <<change this output folder if needed>>'
@@ -512,6 +539,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU9 - 14.0.3030.27 - x64 (KB4341265)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU9 - 14.0.3030.27 - x64 (KB4341265)
 $outputFolder = 'c:\sqlsyms\14.0.3030.27\x64' # <<change this output folder if needed>>'
@@ -531,6 +559,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU8 - 14.0.3029.16 - x64 (KB4338363)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU8 - 14.0.3029.16 - x64 (KB4338363)
 $outputFolder = 'c:\sqlsyms\14.0.3029.16\x64' # <<change this output folder if needed>>'
@@ -550,6 +579,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU7 - 14.0.3026.27 - x64 (KB4229789)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU7 - 14.0.3026.27 - x64 (KB4229789)
 $outputFolder = 'c:\sqlsyms\14.0.3026.27\x64' # <<change this output folder if needed>>'
@@ -569,6 +599,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU6 - 14.0.3025.34 - x64 (KB4101464)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU6 - 14.0.3025.34 - x64 (KB4101464)
 $outputFolder = 'c:\sqlsyms\14.0.3025.34\x64' # <<change this output folder if needed>>'
@@ -588,6 +619,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU5 - 14.0.3023.8 - x64 (KB4092643)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU5 - 14.0.3023.8 - x64 (KB4092643)
 $outputFolder = 'c:\sqlsyms\14.0.3023.8\x64' # <<change this output folder if needed>>'
@@ -607,6 +639,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU4 - 14.0.3022.28 - x64 (KB4056498)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU4 - 14.0.3022.28 - x64 (KB4056498)
 $outputFolder = 'c:\sqlsyms\14.0.3022.28\x64' # <<change this output folder if needed>>'
@@ -626,6 +659,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU3 - 14.0.3015.40 - x64 (KB4052987)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU3 - 14.0.3015.40 - x64 (KB4052987)
 $outputFolder = 'c:\sqlsyms\14.0.3015.40\x64' # <<change this output folder if needed>>'
@@ -645,6 +679,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU2 - 14.0.3008.27 - x64 (KB4052574)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU2 - 14.0.3008.27 - x64 (KB4052574)
 $outputFolder = 'c:\sqlsyms\14.0.3008.27\x64' # <<change this output folder if needed>>'
@@ -664,6 +699,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU1 - 14.0.3006.16 - x64 (KB4038634)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM CU1 - 14.0.3006.16 - x64 (KB4038634)
 $outputFolder = 'c:\sqlsyms\14.0.3006.16\x64' # <<change this output folder if needed>>'
@@ -683,6 +719,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM Jun 2022 GDR - 14.0.2042.3 - x64 (KB5014354)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM Jun 2022 GDR - 14.0.2042.3 - x64 (KB5014354)
 $outputFolder = 'c:\sqlsyms\14.0.2042.3\x64' # <<change this output folder if needed>>'
@@ -702,6 +739,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM GDR - Jan 2021 - 14.0.2037.2 - x64 (KB4583456)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM GDR - Jan 2021 - 14.0.2037.2 - x64 (KB4583456)
 $outputFolder = 'c:\sqlsyms\14.0.2037.2\x64' # <<change this output folder if needed>>'
@@ -721,6 +759,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM GDR - 14.0.2014.14 - x64 (KB4494351)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2014.14 - x64 (KB4494351)
 $outputFolder = 'c:\sqlsyms\14.0.2014.14\x64' # <<change this output folder if needed>>'
@@ -740,6 +779,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM GDR - 14.0.2002.14 - x64 (KB4293803)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2002.14 - x64 (KB4293803)
 $outputFolder = 'c:\sqlsyms\14.0.2002.14\x64' # <<change this output folder if needed>>'
@@ -759,6 +799,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM GDR - 14.0.2000.63 - x64 (KB4057122)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2000.63 - x64 (KB4057122)
 $outputFolder = 'c:\sqlsyms\14.0.2000.63\x64' # <<change this output folder if needed>>'
@@ -778,6 +819,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM RTM - 14.0.1000.169 - x64 (NA)
+Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
 ``` powershell
 # SQL Server 2017 RTM RTM - 14.0.1000.169 - x64 (NA)
 $outputFolder = 'c:\sqlsyms\14.0.1000.169\x64' # <<change this output folder if needed>>'
