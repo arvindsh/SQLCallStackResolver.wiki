@@ -1,5 +1,5 @@
 # SQL Server 2019 RTM Jun 2022 GDR - 15.0.4236.7 - x64 (KB5014353)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM Jun 2022 GDR - 15.0.4236.7 - x64 (KB5014353)
 $outputFolder = 'c:\sqlsyms\15.0.4236.7\x64' # <<change this output folder if needed>>'
@@ -19,7 +19,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU16 - 15.0.4223.1 - x64 (KB5011644)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU16 - 15.0.4223.1 - x64 (KB5011644)
 $outputFolder = 'c:\sqlsyms\15.0.4223.1\x64' # <<change this output folder if needed>>'
@@ -39,7 +39,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU15 - 15.0.4198.2 - x64 (KB5008996)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU15 - 15.0.4198.2 - x64 (KB5008996)
 $outputFolder = 'c:\sqlsyms\15.0.4198.2\x64' # <<change this output folder if needed>>'
@@ -59,7 +59,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU14 - 15.0.4188.2 - x64 (KB5007182)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU14 - 15.0.4188.2 - x64 (KB5007182)
 $outputFolder = 'c:\sqlsyms\15.0.4188.2\x64' # <<change this output folder if needed>>'
@@ -79,7 +79,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU13 - 15.0.4178.1 - x64 (KB5005679)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU13 - 15.0.4178.1 - x64 (KB5005679)
 $outputFolder = 'c:\sqlsyms\15.0.4178.1\x64' # <<change this output folder if needed>>'
@@ -99,7 +99,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU12 - 15.0.4153.1 - x64 (KB5004524)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU12 - 15.0.4153.1 - x64 (KB5004524)
 $outputFolder = 'c:\sqlsyms\15.0.4153.1\x64' # <<change this output folder if needed>>'
@@ -119,7 +119,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU11 - 15.0.4138.2 - x64 (KB5003249)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU11 - 15.0.4138.2 - x64 (KB5003249)
 $outputFolder = 'c:\sqlsyms\15.0.4138.2\x64' # <<change this output folder if needed>>'
@@ -139,7 +139,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU10 - 15.0.4123.1 - x64 (KB5001090)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU10 - 15.0.4123.1 - x64 (KB5001090)
 $outputFolder = 'c:\sqlsyms\15.0.4123.1\x64' # <<change this output folder if needed>>'
@@ -159,7 +159,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU9 - 15.0.4102.2 - x64 (KB5000642)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU9 - 15.0.4102.2 - x64 (KB5000642)
 $outputFolder = 'c:\sqlsyms\15.0.4102.2\x64' # <<change this output folder if needed>>'
@@ -179,7 +179,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU8 + Jan 2021 GDR - 15.0.4083.2 - x64 (KB4583459)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU8 + Jan 2021 GDR - 15.0.4083.2 - x64 (KB4583459)
 $outputFolder = 'c:\sqlsyms\15.0.4083.2\x64' # <<change this output folder if needed>>'
@@ -199,7 +199,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU8 - 15.0.4073.23 - x64 (KB4577194)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU8 - 15.0.4073.23 - x64 (KB4577194)
 $outputFolder = 'c:\sqlsyms\15.0.4073.23\x64' # <<change this output folder if needed>>'
@@ -219,7 +219,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU6 - 15.0.4053.23 - x64 (KB4563110)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU6 - 15.0.4053.23 - x64 (KB4563110)
 $outputFolder = 'c:\sqlsyms\15.0.4053.23\x64' # <<change this output folder if needed>>'
@@ -239,7 +239,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU5 - 15.0.4043.16 - x64 (KB4552255)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU5 - 15.0.4043.16 - x64 (KB4552255)
 $outputFolder = 'c:\sqlsyms\15.0.4043.16\x64' # <<change this output folder if needed>>'
@@ -259,7 +259,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU4 - 15.0.4033.1 - x64 (KB4548597)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU4 - 15.0.4033.1 - x64 (KB4548597)
 $outputFolder = 'c:\sqlsyms\15.0.4033.1\x64' # <<change this output folder if needed>>'
@@ -279,7 +279,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU3 - 15.0.4023.6 - x64 (KB4538853)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU3 - 15.0.4023.6 - x64 (KB4538853)
 $outputFolder = 'c:\sqlsyms\15.0.4023.6\x64' # <<change this output folder if needed>>'
@@ -299,7 +299,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU2 - 15.0.4013.40 - x64 (KB4536075)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU2 - 15.0.4013.40 - x64 (KB4536075)
 $outputFolder = 'c:\sqlsyms\15.0.4013.40\x64' # <<change this output folder if needed>>'
@@ -319,7 +319,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM CU1 - 15.0.4003.23 - x64 (KB4527376)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM CU1 - 15.0.4003.23 - x64 (KB4527376)
 $outputFolder = 'c:\sqlsyms\15.0.4003.23\x64' # <<change this output folder if needed>>'
@@ -339,7 +339,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM Jun 2022 GDR - 15.0.2095.3 - x64 (KB5014356)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM Jun 2022 GDR - 15.0.2095.3 - x64 (KB5014356)
 $outputFolder = 'c:\sqlsyms\15.0.2095.3\x64' # <<change this output folder if needed>>'
@@ -359,7 +359,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM GDR - Jan 2021 - 15.0.2080.9 - x64 (KB4583458)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM GDR - Jan 2021 - 15.0.2080.9 - x64 (KB4583458)
 $outputFolder = 'c:\sqlsyms\15.0.2080.9\x64' # <<change this output folder if needed>>'
@@ -379,7 +379,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM Servicing Update (GDR1) - 15.0.2070.41 - x64 (KB4517790)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM Servicing Update (GDR1) - 15.0.2070.41 - x64 (KB4517790)
 $outputFolder = 'c:\sqlsyms\15.0.2070.41\x64' # <<change this output folder if needed>>'
@@ -399,7 +399,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RTM RTM - 15.0.2000.5 - x64 (Nov 2019)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RTM RTM - 15.0.2000.5 - x64 (Nov 2019)
 $outputFolder = 'c:\sqlsyms\15.0.2000.5\x64' # <<change this output folder if needed>>'
@@ -419,7 +419,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 RC RC1 - 15.0.1900.25 - x64 (Aug 2019)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 RC RC1 - 15.0.1900.25 - x64 (Aug 2019)
 $outputFolder = 'c:\sqlsyms\15.0.1900.25\x64' # <<change this output folder if needed>>'
@@ -438,7 +438,7 @@ if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'htt
 ```
 
 # SQL Server 2019 CTP CTP 3.2 - 15.0.1800.32 - x64 (Jul 2019)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP 3.2 - 15.0.1800.32 - x64 (Jul 2019)
 $outputFolder = 'c:\sqlsyms\15.0.1800.32\x64' # <<change this output folder if needed>>'
@@ -457,7 +457,7 @@ if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'htt
 ```
 
 # SQL Server 2019 CTP CTP3.1 - 15.0.1700.37 - x64 (Jun 2019)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP3.1 - 15.0.1700.37 - x64 (Jun 2019)
 $outputFolder = 'c:\sqlsyms\15.0.1700.37\x64' # <<change this output folder if needed>>'
@@ -477,7 +477,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 CTP CTP3.0 - 15.0.1600.8 - x64 (May 2019)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP3.0 - 15.0.1600.8 - x64 (May 2019)
 $outputFolder = 'c:\sqlsyms\15.0.1600.8\x64' # <<change this output folder if needed>>'
@@ -497,7 +497,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 CTP CTP2.5 - 15.0.1500.28 - x64 (April 2019)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP2.5 - 15.0.1500.28 - x64 (April 2019)
 $outputFolder = 'c:\sqlsyms\15.0.1500.28\x64' # <<change this output folder if needed>>'
@@ -517,7 +517,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 CTP CTP2.4 - 15.0.1400.75 - x64 (March 2019)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP2.4 - 15.0.1400.75 - x64 (March 2019)
 $outputFolder = 'c:\sqlsyms\15.0.1400.75\x64' # <<change this output folder if needed>>'
@@ -537,7 +537,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 CTP CTP2.3 - 15.0.1300.359 - x64 (Feb 2019)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP2.3 - 15.0.1300.359 - x64 (Feb 2019)
 $outputFolder = 'c:\sqlsyms\15.0.1300.359\x64' # <<change this output folder if needed>>'
@@ -557,7 +557,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 CTP CTP2.2 - 15.0.1200.24 - x64 (Dec 2018)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP2.2 - 15.0.1200.24 - x64 (Dec 2018)
 $outputFolder = 'c:\sqlsyms\15.0.1200.24\x64' # <<change this output folder if needed>>'
@@ -577,7 +577,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 CTP CTP2.1 - 15.0.1100.94 - x64 (Nov 2018)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP2.1 - 15.0.1100.94 - x64 (Nov 2018)
 $outputFolder = 'c:\sqlsyms\15.0.1100.94\x64' # <<change this output folder if needed>>'
@@ -597,7 +597,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2019 CTP CTP2.0 - 15.0.1000.34 - x64 (Oct 2018)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2019 CTP CTP2.0 - 15.0.1000.34 - x64 (Oct 2018)
 $outputFolder = 'c:\sqlsyms\15.0.1000.34\x64' # <<change this output folder if needed>>'

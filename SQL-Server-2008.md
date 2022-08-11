@@ -1,5 +1,5 @@
 # SQL Server 2008 SP4 Security update January 6, 2018 - 10.0.6556.0 - x64 (4057114)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 Security update January 6, 2018 - 10.0.6556.0 - x64 (4057114)
 $outputFolder = 'c:\sqlsyms\10.0.6556.0\x64' # <<change this output folder if needed>>'
@@ -11,7 +11,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 Security update January 6, 2018 - 10.0.6556.0 - x86 (4057114)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 Security update January 6, 2018 - 10.0.6556.0 - x86 (4057114)
 $outputFolder = 'c:\sqlsyms\10.0.6556.0\x86' # <<change this output folder if needed>>'
@@ -23,7 +23,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 Hotfix KB3146034 - 10.0.6547.0 - x64 (3146034)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 Hotfix KB3146034 - 10.0.6547.0 - x64 (3146034)
 $outputFolder = 'c:\sqlsyms\10.0.6547.0\x64' # <<change this output folder if needed>>'
@@ -35,7 +35,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 Hotfix KB3146034 - 10.0.6547.0 - x86 (3146034)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 Hotfix KB3146034 - 10.0.6547.0 - x86 (3146034)
 $outputFolder = 'c:\sqlsyms\10.0.6547.0\x86' # <<change this output folder if needed>>'
@@ -47,7 +47,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 QFE for MS15-058 - 10.0.6535.0 - x64 (3045308)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 QFE for MS15-058 - 10.0.6535.0 - x64 (3045308)
 $outputFolder = 'c:\sqlsyms\10.0.6535.0\x64' # <<change this output folder if needed>>'
@@ -59,7 +59,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 QFE for MS15-058 - 10.0.6535.0 - x86 (3045308)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 QFE for MS15-058 - 10.0.6535.0 - x86 (3045308)
 $outputFolder = 'c:\sqlsyms\10.0.6535.0\x86' # <<change this output folder if needed>>'
@@ -71,7 +71,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 Hotfix KB3034373 - 10.0.6526.0 - x64 (3034373)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 Hotfix KB3034373 - 10.0.6526.0 - x64 (3034373)
 $outputFolder = 'c:\sqlsyms\10.0.6526.0\x64' # <<change this output folder if needed>>'
@@ -83,7 +83,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 Hotfix KB3034373 - 10.0.6526.0 - x86 (3034373)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 Hotfix KB3034373 - 10.0.6526.0 - x86 (3034373)
 $outputFolder = 'c:\sqlsyms\10.0.6526.0\x86' # <<change this output folder if needed>>'
@@ -95,7 +95,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 Security Update MS15-058 July 14, 2015 - 10.0.6241.0 - x64 (3045311)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 Security Update MS15-058 July 14, 2015 - 10.0.6241.0 - x64 (3045311)
 $outputFolder = 'c:\sqlsyms\10.0.6241.0\x64' # <<change this output folder if needed>>'
@@ -107,7 +107,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 Security Update MS15-058 July 14, 2015 - 10.0.6241.0 - x86 (3045311)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 Security Update MS15-058 July 14, 2015 - 10.0.6241.0 - x86 (3045311)
 $outputFolder = 'c:\sqlsyms\10.0.6241.0\x86' # <<change this output folder if needed>>'
@@ -119,7 +119,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 SP4 - 10.0.6000.29 - x64 (2979597)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 SP4 - 10.0.6000.29 - x64 (2979597)
 $outputFolder = 'c:\sqlsyms\10.0.6000.29\x64' # <<change this output folder if needed>>'
@@ -131,7 +131,7 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial.pdb")) { Invoke-WebRequest -
 ```
 
 # SQL Server 2008 SP4 SP4 - 10.0.6000.29 - x86 (2979597)
-Legal notice: Usage of the microsoft symbol server is covered by the license terms published at https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
 # SQL Server 2008 SP4 SP4 - 10.0.6000.29 - x86 (2979597)
 $outputFolder = 'c:\sqlsyms\10.0.6000.29\x86' # <<change this output folder if needed>>'
