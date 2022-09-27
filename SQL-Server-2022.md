@@ -1,3 +1,23 @@
+# SQL Server 2022 CTP RC 1 - 16.0.950.9 - x64 (Date - 2022-09-22)
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+``` powershell
+# SQL Server 2022 CTP RC 1 - 16.0.950.9 - x64 (Date - 2022-09-22)
+$outputFolder = 'c:\sqlsyms\16.0.950.9\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/64da745a09e64bbabf9b2004a36b35f72/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/0332b725e2df4caeb1ce5cdb54a57afc2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/68d87a34214e424da4362732eee1a1de2/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/5e081243328b44109f2c217279383cdc2/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/53a20aad97a34fbda99d808c7331a9731/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/403357d3e39b471c9629adeab703e6cf2/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/308b3da8de3a49498ea1d91719fd70f91/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/a6c4014abe0444ee8d7dee34c50fe3031/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/50fe8be92e1f4d03a911f64d8d33c2b21/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/7d70991211d64f148f104864429232441/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/acb957ef23e8412dac973ed4f71076212/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial160.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial160.pdb/86b4fc0c9e74485db4edab99f26a33c81/SqlServerSpatial160.pdb' -OutFile "$outputFolder\SqlServerSpatial160.pdb" } # File version 2022.0160.0950.09 ((SQL22_RTM).220913-1734)
+```
+
 # SQL Server 2022 CTP RC 0 - 16.0.900.6 - x64 (Date - 2022-08-23)
 Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
