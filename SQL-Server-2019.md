@@ -1,3 +1,23 @@
+# SQL Server 2019 RTM CU27 + Jul 2024 GDR - 15.0.4382.1 - x64 (KB5040948)
+Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+``` powershell
+# SQL Server 2019 RTM CU27 + Jul 2024 GDR - 15.0.4382.1 - x64 (KB5040948)
+$outputFolder = 'c:\sqlsyms\15.0.4382.1\x64' # <<change this output folder if needed>>'
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/342182cb8e2c4d0a8c71475475138a712/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/7acb344c3feb4d3c8c54b9f050b9c85b2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/aca794434bcb4b4f8a7510e2f7771a002/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/241608f31cf8461382e3c98e5dcdb30a2/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/033354b8ba564b0081d950f3f6c7dadf1/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/0dd6cc8eaa5b4abab5da9224f78c6f342/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/2ae7bd677e964969a707d30d18fb32021/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/7e4125961d50491fb01c67f363d6d2021/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/3dd8a1505b854edda55e420fb333175c1/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/e7374e30161d442ab80e49b766aaf68f1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/68ed881b7bf64c3fa148df0e1070a98d2/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial150.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial150.pdb/94a48c1dc6d0457284a6660e7b7b3c1b1/SqlServerSpatial150.pdb' -OutFile "$outputFolder\SqlServerSpatial150.pdb" } # File version 2019.0150.4382.01 ((sql2019_rtm_qfe-cu27-gdr3).240702-0232)
+```
+
 # SQL Server 2019 RTM CU27 - 15.0.4375.4 - x64 (KB5037331)
 Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
 ``` powershell
