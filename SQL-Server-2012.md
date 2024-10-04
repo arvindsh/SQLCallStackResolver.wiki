@@ -1,8 +1,10 @@
 # SQL Server 2012 SP4 GDR - Jan 2021 - 11.0.7507.2 - x64 (KB4583465)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 GDR - Jan 2021 - 11.0.7507.2 - x64 (KB4583465)
-$outputFolder = 'c:\sqlsyms\11.0.7507.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7507.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/e86c04427d2447a28d5d1f607be905a92/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/9bbd4c64a8b64a1c90e70b3db143849c2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0030 )
@@ -15,10 +17,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP4 GDR - Jan 2021 - 11.0.7507.2 - x86 (KB4583465)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 GDR - Jan 2021 - 11.0.7507.2 - x86 (KB4583465)
-$outputFolder = 'c:\sqlsyms\11.0.7507.2\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7507.2\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/b5fa40a0d4044b4b965812b965f50a7d2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/54808f007a314c779f731d27e3f567be2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7507.02 ((SQL11_SP4_QFE-OD).201101-0026 )
@@ -31,10 +35,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP4 Security update - 11.0.7493.4 - x64 (4532098)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 Security update - 11.0.7493.4 - x64 (4532098)
-$outputFolder = 'c:\sqlsyms\11.0.7493.4\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7493.4\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/480435d60ca54ce381ec0e8a0a0d76a02/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7493.04 ((SQL11_SP4_QFE-OD).191224-1917 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e6c9aa0810194fa6b574b7215b217af72/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7493.04 ((SQL11_SP4_QFE-OD).191224-1917 )
@@ -47,10 +53,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP4 Security update - 11.0.7493.4 - x86 (4532098)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 Security update - 11.0.7493.4 - x86 (4532098)
-$outputFolder = 'c:\sqlsyms\11.0.7493.4\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7493.4\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/ba8f818630714eb7b381ec0649b061302/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7493.04 ((SQL11_SP4_QFE-OD).191224-2006 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/7e0415dd919840948ef712d61810daec2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7493.04 ((SQL11_SP4_QFE-OD).191224-2006 )
@@ -63,10 +71,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP4 Hotfix 4091266 - 11.0.7469.6 - x64 (4091266)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 Hotfix 4091266 - 11.0.7469.6 - x64 (4091266)
-$outputFolder = 'c:\sqlsyms\11.0.7469.6\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7469.6\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/0f91402cd2414afc9a2e81c7af9af9f32/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/514d1b21c758466fa5812d26da1b58de2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
@@ -79,10 +89,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP4 Hotfix 4091266 - 11.0.7469.6 - x86 (4091266)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 Hotfix 4091266 - 11.0.7469.6 - x86 (4091266)
-$outputFolder = 'c:\sqlsyms\11.0.7469.6\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7469.6\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/a95e440af92540b7a0216cca28c2e8b62/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/db6f725509df4ae384ffdca7d0b9eae32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7469.06 ((SQL11_PCU_Main).180228-1732 )
@@ -95,10 +107,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP4 Security update - 11.0.7462.6 - x64 (4057116)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 Security update - 11.0.7462.6 - x64 (4057116)
-$outputFolder = 'c:\sqlsyms\11.0.7462.6\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7462.6\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/97bc282def8043728f8e03d389c56c852/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/91c7c41bb798485595f5be3f1b3125e92/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2156 )
@@ -111,10 +125,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP4 Security update - 11.0.7462.6 - x86 (4057116)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 Security update - 11.0.7462.6 - x86 (4057116)
-$outputFolder = 'c:\sqlsyms\11.0.7462.6\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7462.6\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/31d8d73fc89d494481d3ea3bc23d664c2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2153 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/dc4b8738e9c040dca6bda5c19fa15d782/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7462.06 ((SQL11_PCU_Main).180105-2153 )
@@ -127,10 +143,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP4 SP4 - 11.0.7001.0 - x64 (4018073)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 SP4 - 11.0.7001.0 - x64 (4018073)
-$outputFolder = 'c:\sqlsyms\11.0.7001.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7001.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/d037a5a441e9428386cb7b6ccda51df82/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1011 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/61a529bd489946bf98c89d9f471a16032/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1011 )
@@ -139,13 +157,16 @@ if (-not (Test-Path "$outputFolder\sqltses.pdb")) { Invoke-WebRequest -uri 'http
 if (-not (Test-Path "$outputFolder\SqlAccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlAccess.pdb/cc41b4cad8244f08ab3662e2572863e61/SqlAccess.pdb' -OutFile "$outputFolder\SqlAccess.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1011 )
 if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/c87b18fbc7da4990a51487628770c54e1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1011 )
 if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/2d2b68a253924aeea6931cd5801d56b52/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1011 )
+if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial110.pdb/fd1f9efaaa6d49358671bed1b4c5f4001/SqlServerSpatial110.pdb' -OutFile "$outputFolder\SqlServerSpatial110.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1011 )
 ```
 
 # SQL Server 2012 SP4 SP4 - 11.0.7001.0 - x86 (4018073)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP4 SP4 - 11.0.7001.0 - x86 (4018073)
-$outputFolder = 'c:\sqlsyms\11.0.7001.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.7001.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/1f36dddd3d7d43eb9626cc5adbaa603c2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1005 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f82f4ae4a2e74ae59338143499fdfd7a2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1005 )
@@ -154,13 +175,16 @@ if (-not (Test-Path "$outputFolder\sqltses.pdb")) { Invoke-WebRequest -uri 'http
 if (-not (Test-Path "$outputFolder\SqlAccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlAccess.pdb/52059b5d64564a1b935825899d6a09511/SqlAccess.pdb' -OutFile "$outputFolder\SqlAccess.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1005 )
 if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/039700e384e2462d9a74eeae3864859d1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1005 )
 if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/fbc3c51cbd1149ecbd8fcfb23aeee3b62/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1005 )
+if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial110.pdb/3f308adbcb5f4f5fb297ae5a18d094b31/SqlServerSpatial110.pdb' -OutFile "$outputFolder\SqlServerSpatial110.pdb" } # File version 2011.0110.7001.00 ((SQL11_PCU_Main).170815-1005 )
 ```
 
 # SQL Server 2012 SP3 CU9 - 11.0.6598.0 - x64 (4016762)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU9 - 11.0.6598.0 - x64 (4016762)
-$outputFolder = 'c:\sqlsyms\11.0.6598.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6598.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/109c9b322c6c41aaad2d6361ed344ad02/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6598.00 ((SQL11_SP3_QFE-CU).170418-1648 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e734e7142f47477eac0a02a531dffe772/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6598.00 ((SQL11_SP3_QFE-CU).170418-1648 )
@@ -173,10 +197,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU9 - 11.0.6598.0 - x86 (4016762)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU9 - 11.0.6598.0 - x86 (4016762)
-$outputFolder = 'c:\sqlsyms\11.0.6598.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6598.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/708b17ec74154260be962ee64c2c9f7e2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6598.00 ((SQL11_SP3_QFE-CU).170418-1707 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/45fca01235c64d0f91cf52c1b2c7b6682/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6598.00 ((SQL11_SP3_QFE-CU).170418-1707 )
@@ -189,10 +215,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU7 - 11.0.6579.0 - x64 (3205051)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU7 - 11.0.6579.0 - x64 (3205051)
-$outputFolder = 'c:\sqlsyms\11.0.6579.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6579.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/28783150f1ee4dbf92e0499225b7590c2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6579.00 ((SQL11_SP3_QFE-CU).161222-1109 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/b35286f6930c49498baee55c30e567e12/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6579.00 ((SQL11_SP3_QFE-CU).161222-1109 )
@@ -205,10 +233,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU7 - 11.0.6579.0 - x86 (3205051)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU7 - 11.0.6579.0 - x86 (3205051)
-$outputFolder = 'c:\sqlsyms\11.0.6579.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6579.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/8a904b0b2b754631a46c28eb44dd2efe2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6579.00 ((SQL11_SP3_QFE-CU).161222-1119 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/661d636bc116485dbf546433cff31f072/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6579.00 ((SQL11_SP3_QFE-CU).161222-1119 )
@@ -221,10 +251,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU6 - 11.0.6567.0 - x64 (3194992)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU6 - 11.0.6567.0 - x64 (3194992)
-$outputFolder = 'c:\sqlsyms\11.0.6567.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6567.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/bb6184470be14d70a6171a0abf7ff4142/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6567.00 ((SQL11_SP3_QFE-CU).161010-1832 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/59c4ce23af154338a104308ac0cce6232/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6567.00 ((SQL11_SP3_QFE-CU).161010-1832 )
@@ -237,10 +269,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU6 - 11.0.6567.0 - x86 (3194992)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU6 - 11.0.6567.0 - x86 (3194992)
-$outputFolder = 'c:\sqlsyms\11.0.6567.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6567.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/6830ed55a6d6494b80e8f5b71fd30d8d2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6567.00 ((SQL11_SP3_QFE-CU).161010-1959 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/913bea3e2f604ac6b5f2fb46bca63fd22/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6567.00 ((SQL11_SP3_QFE-CU).161010-1959 )
@@ -253,10 +287,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU5 - 11.0.6544.0 - x64 (3180915)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU5 - 11.0.6544.0 - x64 (3180915)
-$outputFolder = 'c:\sqlsyms\11.0.6544.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6544.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/b3a2c45b9cd04194ad768faff2dd480e1/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2011.0110.6544.00 ((SQL11_SP3_QFE-CU).160829-1346 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e8b5df585c394779a2ff88a39458ebfa1/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6544.00 ((SQL11_SP3_QFE-CU).160829-1346 )
@@ -269,10 +305,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU5 - 11.0.6544.0 - x86 (3180915)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU5 - 11.0.6544.0 - x86 (3180915)
-$outputFolder = 'c:\sqlsyms\11.0.6544.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6544.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/58621a8e7f424ceaaf82b6a8621ad5ae2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6544.00 ((SQL11_SP3_QFE-CU).160829-1356 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/b5cfcf4e10fc47c9b1c57156d868ea882/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6544.00 ((SQL11_SP3_QFE-CU).160829-1356 )
@@ -285,10 +323,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU4 - 11.0.6540.0 - x64 (3165264)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU4 - 11.0.6540.0 - x64 (3165264)
-$outputFolder = 'c:\sqlsyms\11.0.6540.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6540.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/05130a8e03694effbf4ee0a5d93d6f022/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6540.00 ((SQL11_SP3_QFE-CU).160623-1731 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/d91b0bd2f080497d8898ca7dc13564e12/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6540.00 ((SQL11_SP3_QFE-CU).160623-1731 )
@@ -301,10 +341,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU4 - 11.0.6540.0 - x86 (3165264)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU4 - 11.0.6540.0 - x86 (3165264)
-$outputFolder = 'c:\sqlsyms\11.0.6540.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6540.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/7abb3b2c641e462d99e832cfaa77b5022/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6540.00 ((SQL11_SP3_QFE-CU).160623-1729 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a3440669ec5541c8a7aafd6b6a7e5c152/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6540.00 ((SQL11_SP3_QFE-CU).160623-1729 )
@@ -317,10 +359,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU3 - 11.0.6537.0 - x64 (3152635)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU3 - 11.0.6537.0 - x64 (3152635)
-$outputFolder = 'c:\sqlsyms\11.0.6537.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6537.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/784b2d2a11f4459784a98a777a61e39e2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6537.00 ((SQL11_SP3_QFE-CU).160428-1744 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/41074d77469a4e0e9217c8e29cb4ed772/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6537.00 ((SQL11_SP3_QFE-CU).160428-1744 )
@@ -333,10 +377,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU3 - 11.0.6537.0 - x86 (3152635)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU3 - 11.0.6537.0 - x86 (3152635)
-$outputFolder = 'c:\sqlsyms\11.0.6537.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6537.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/87293ca873904ed2b56237e34e3e1f1a2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6537.00 ((SQL11_SP3_QFE-CU).160428-1744 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e43071f0910a4ea7bf86b1d5ccc3fd3a2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6537.00 ((SQL11_SP3_QFE-CU).160428-1744 )
@@ -349,10 +395,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU2 - 11.0.6523.0 - x64 (3137746)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU2 - 11.0.6523.0 - x64 (3137746)
-$outputFolder = 'c:\sqlsyms\11.0.6523.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6523.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/fcafe44179a349b4b1a42e17631445382/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6523.00 ((SQL11_SP3_QFE-CU).160302-2113 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/04ab05307b834b1e93aaa5957b68ce492/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6523.00 ((SQL11_SP3_QFE-CU).160302-2113 )
@@ -365,10 +413,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU2 - 11.0.6523.0 - x86 (3137746)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU2 - 11.0.6523.0 - x86 (3137746)
-$outputFolder = 'c:\sqlsyms\11.0.6523.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6523.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/68a1704d4c60484abdab611a4011ebd22/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6523.00 ((SQL11_SP3_QFE-CU).160302-2116 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/2b713f51cb3a475c8a0ade5063d183c52/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6523.00 ((SQL11_SP3_QFE-CU).160302-2116 )
@@ -381,10 +431,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU1 - 11.0.6518.0 - x64 (3123299)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU1 - 11.0.6518.0 - x64 (3123299)
-$outputFolder = 'c:\sqlsyms\11.0.6518.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6518.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/a311f07702a44e019573de6bc28d9a802/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6518.00 ((SQL11_SP3_QFE-CU).160107-1429 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/122248fa6f9643ffaa1d4b98a8b852892/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6518.00 ((SQL11_SP3_QFE-CU).160107-1429 )
@@ -397,10 +449,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 CU1 - 11.0.6518.0 - x86 (3123299)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 CU1 - 11.0.6518.0 - x86 (3123299)
-$outputFolder = 'c:\sqlsyms\11.0.6518.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6518.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/85e2f9abea704a94a052cfe9a6dee0572/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6518.00 ((SQL11_SP3_QFE-CU).160107-1429 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/1522388b2b31493585a6e2b4f2624aa12/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6518.00 ((SQL11_SP3_QFE-CU).160107-1429 )
@@ -413,10 +467,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 SP3 - 11.0.6020.0 - x64 (3072779)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 SP3 - 11.0.6020.0 - x64 (3072779)
-$outputFolder = 'c:\sqlsyms\11.0.6020.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6020.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/8c2548391c41414994a23eb9e1ffbc5d2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6020.00 ((SQL11_PCU_Main).151020-1526 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/8bcf882af198453eae955b7af05df27a2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6020.00 ((SQL11_PCU_Main).151020-1526 )
@@ -429,10 +485,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP3 SP3 - 11.0.6020.0 - x86 (3072779)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP3 SP3 - 11.0.6020.0 - x86 (3072779)
-$outputFolder = 'c:\sqlsyms\11.0.6020.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.6020.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/9c88c47ad634432f947247b93a4c437a2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.6020.00 ((SQL11_PCU_Main).151020-1525 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/70e38bc1d979482ab3577c81191a07892/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.6020.00 ((SQL11_PCU_Main).151020-1525 )
@@ -445,10 +503,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU16 - 11.0.5678.0 - x64 (3205054)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU16 - 11.0.5678.0 - x64 (3205054)
-$outputFolder = 'c:\sqlsyms\11.0.5678.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5678.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/db25800662db4aa5abc2fe3b1dfa40892/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5678.00 ((SQL11_SP2_QFE-CU).161216-1503 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/c2962322b56545e18fdd1947d7a3f5552/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5678.00 ((SQL11_SP2_QFE-CU).161216-1503 )
@@ -461,10 +521,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU16 - 11.0.5678.0 - x86 (3205054)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU16 - 11.0.5678.0 - x86 (3205054)
-$outputFolder = 'c:\sqlsyms\11.0.5678.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5678.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/c7c7b2fbe65140d48fbfb488363088822/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5678.00 ((SQL11_SP2_QFE-CU).161216-1502 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/b4a31b7568c54b6db1e29cfd4a8c62a12/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5678.00 ((SQL11_SP2_QFE-CU).161216-1502 )
@@ -477,10 +539,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU15 - 11.0.5676.0 - x64 (3205416)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU15 - 11.0.5676.0 - x64 (3205416)
-$outputFolder = 'c:\sqlsyms\11.0.5676.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5676.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/dd1ba68516834e3eac8754e0c3f763a62/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5676.00 ((SQL11_SP2_QFE-CU).161010-1819 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/d4489a41a7864f41a583d818941820bb2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5676.00 ((SQL11_SP2_QFE-CU).161010-1819 )
@@ -493,10 +557,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU15 - 11.0.5676.0 - x86 (3205416)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU15 - 11.0.5676.0 - x86 (3205416)
-$outputFolder = 'c:\sqlsyms\11.0.5676.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5676.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/c5dce76c002d40228af8b7f4334c43382/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5676.00 ((SQL11_SP2_QFE-CU).161010-1819 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f9ca6e1c1c5a48509ef17541f440110d2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5676.00 ((SQL11_SP2_QFE-CU).161010-1819 )
@@ -509,10 +575,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU14 - 11.0.5657.0 - x64 (3180914)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU14 - 11.0.5657.0 - x64 (3180914)
-$outputFolder = 'c:\sqlsyms\11.0.5657.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5657.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/25d44c4a218a45e69440f64a6c2f39022/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5657.00 ((SQL11_SP2_QFE-CU).160825-1743 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/4ef82375cf4e42a8be639daea082a4c52/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5657.00 ((SQL11_SP2_QFE-CU).160825-1743 )
@@ -525,10 +593,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU14 - 11.0.5657.0 - x86 (3180914)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU14 - 11.0.5657.0 - x86 (3180914)
-$outputFolder = 'c:\sqlsyms\11.0.5657.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5657.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/ce78955c784c48afa622c25baf31d45b2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5657.00 ((SQL11_SP2_QFE-CU).160825-1749 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/213855c2ec884f97896f2de644073c0e2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5657.00 ((SQL11_SP2_QFE-CU).160825-1749 )
@@ -541,10 +611,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU13 - 11.0.5655.0 - x64 (3165266)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU13 - 11.0.5655.0 - x64 (3165266)
-$outputFolder = 'c:\sqlsyms\11.0.5655.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5655.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/a433571fbd0c41f5ac4d33283de127002/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5655.00 ((SQL11_SP2_QFE-CU).160705-1418 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/960013cc86c5408f9808f8378e2da08a2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5655.00 ((SQL11_SP2_QFE-CU).160705-1418 )
@@ -557,10 +629,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU13 - 11.0.5655.0 - x86 (3165266)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU13 - 11.0.5655.0 - x86 (3165266)
-$outputFolder = 'c:\sqlsyms\11.0.5655.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5655.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/a40567d01f594052a94636f0cd569c541/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2011.0110.5655.00 ((SQL11_SP2_QFE-CU).160705-1417 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/6f33217e9aa04118a60392866667a4dd1/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5655.00 ((SQL11_SP2_QFE-CU).160705-1417 )
@@ -573,10 +647,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU12 - 11.0.5649.0 - x64 (3152637)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU12 - 11.0.5649.0 - x64 (3152637)
-$outputFolder = 'c:\sqlsyms\11.0.5649.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5649.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/3b91a33f51794e3caa45dae0a72e3c9e2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5649.00 ((SQL11_SP2_QFE-CU).160424-0952 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/8981f04bfc6b49b1bc366fdbba7ac9bc2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5649.00 ((SQL11_SP2_QFE-CU).160424-0952 )
@@ -589,10 +665,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU12 - 11.0.5649.0 - x86 (3152637)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU12 - 11.0.5649.0 - x86 (3152637)
-$outputFolder = 'c:\sqlsyms\11.0.5649.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5649.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/0a81fe91a80c4005abc46c2263f09c4c2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5649.00 ((SQL11_SP2_QFE-CU).160424-1132 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e3044265c315485f8812fef56a7e73b72/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5649.00 ((SQL11_SP2_QFE-CU).160424-1132 )
@@ -605,10 +683,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU11 - 11.0.5646.0 - x64 (3137745)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU11 - 11.0.5646.0 - x64 (3137745)
-$outputFolder = 'c:\sqlsyms\11.0.5646.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5646.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/cd7a679d23ce4318ae4f9bd42021a1712/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5646.00 ((SQL11_SP2_QFE-CU).160226-1734 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/90d74a8ca29a4f30944f5fdfaba0c83c2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5646.00 ((SQL11_SP2_QFE-CU).160226-1734 )
@@ -621,10 +701,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU11 - 11.0.5646.0 - x86 (3137745)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU11 - 11.0.5646.0 - x86 (3137745)
-$outputFolder = 'c:\sqlsyms\11.0.5646.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5646.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/1747440228a742e590232cb45d5be3b72/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5646.00 ((SQL11_SP2_QFE-CU).160226-1735 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/95cfc60f73d24ed7b89a90a7ebbbaeef2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5646.00 ((SQL11_SP2_QFE-CU).160226-1735 )
@@ -637,10 +719,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU10 - 11.0.5644.2 - x64 (3120313)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU10 - 11.0.5644.2 - x64 (3120313)
-$outputFolder = 'c:\sqlsyms\11.0.5644.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5644.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/d8768549cb5345399f4fe1cea88794752/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5644.02 ((SQL11_SP2_QFE-CU).160107-2337 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/2cfeaeeffde843899bf0085a1fe229fc2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5644.02 ((SQL11_SP2_QFE-CU).160107-2337 )
@@ -653,10 +737,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU10 - 11.0.5644.2 - x86 (3120313)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU10 - 11.0.5644.2 - x86 (3120313)
-$outputFolder = 'c:\sqlsyms\11.0.5644.2\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5644.2\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/7826cfcc93bd484fabcb123fb93136b72/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5644.02 ((SQL11_SP2_QFE-CU).160107-2309 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/030e8e2257cc4ca6a2e48a05ce239b412/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5644.02 ((SQL11_SP2_QFE-CU).160107-2309 )
@@ -669,10 +755,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU9 - 11.0.5641.0 - x64 (3098512)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU9 - 11.0.5641.0 - x64 (3098512)
-$outputFolder = 'c:\sqlsyms\11.0.5641.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5641.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/a521723dc40a41ae90e5d3f588fa0ccf2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5641.00 ((SQL11_SP2_QFE-CU).151020-1624 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/8321e31318604a69993a346d0006baa02/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5641.00 ((SQL11_SP2_QFE-CU).151020-1624 )
@@ -685,10 +773,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU9 - 11.0.5641.0 - x86 (3098512)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU9 - 11.0.5641.0 - x86 (3098512)
-$outputFolder = 'c:\sqlsyms\11.0.5641.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5641.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/90707b52346e4f2081ee4b57991465f02/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5641.00 ((SQL11_SP2_QFE-CU).151020-1623 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/dadbef50fe024e9fa2ab29facd23364e2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5641.00 ((SQL11_SP2_QFE-CU).151020-1623 )
@@ -701,10 +791,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU8 - 11.0.5634.1 - x64 (3082561)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU8 - 11.0.5634.1 - x64 (3082561)
-$outputFolder = 'c:\sqlsyms\11.0.5634.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5634.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/61ef98bf0c944d27bdcdcbe956a71f532/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5634.01 ((SQL11_SP2_QFE-CU).150903-1845 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e32a770828b441ea83876963f8915c642/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5634.01 ((SQL11_SP2_QFE-CU).150903-1845 )
@@ -717,10 +809,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU8 - 11.0.5634.1 - x86 (3082561)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU8 - 11.0.5634.1 - x86 (3082561)
-$outputFolder = 'c:\sqlsyms\11.0.5634.1\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5634.1\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/eaf68945f2a744b49102874620c553442/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5634.01 ((SQL11_SP2_QFE-CU).150903-1831 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/62d91f546d724970a297824753b247a62/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5634.01 ((SQL11_SP2_QFE-CU).150903-1831 )
@@ -733,10 +827,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU7 - 11.0.5623.0 - x64 (3072100)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU7 - 11.0.5623.0 - x64 (3072100)
-$outputFolder = 'c:\sqlsyms\11.0.5623.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5623.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/ae8dca071dd14b8588f8c1e8355750c42/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5623.00 ((SQL11_SP2_QFE-CU).150709-1152 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e7c57dfa80174541b048819804823b642/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5623.00 ((SQL11_SP2_QFE-CU).150709-1152 )
@@ -749,10 +845,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU7 - 11.0.5623.0 - x86 (3072100)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU7 - 11.0.5623.0 - x86 (3072100)
-$outputFolder = 'c:\sqlsyms\11.0.5623.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5623.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/473e800d9eeb4e4097e87652ab5aaa052/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5623.00 ((SQL11_SP2_QFE-CU).150709-1156 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/19adc0aa5e1249238e244b5ba9e0f2492/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5623.00 ((SQL11_SP2_QFE-CU).150709-1156 )
@@ -765,10 +863,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU6 - 11.0.5592.0 - x64 (3052468)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU6 - 11.0.5592.0 - x64 (3052468)
-$outputFolder = 'c:\sqlsyms\11.0.5592.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5592.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/a9e46f8055ae4cb5aa344fb96e73ca7e2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5592.00 ((SQL11_SP2_QFE-CU).150417-1509 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/cf97aed844944105b2d8ed9a933dc1522/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5592.00 ((SQL11_SP2_QFE-CU).150417-1509 )
@@ -781,10 +881,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU6 - 11.0.5592.0 - x86 (3052468)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU6 - 11.0.5592.0 - x86 (3052468)
-$outputFolder = 'c:\sqlsyms\11.0.5592.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5592.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/90b88bf18b2b483bbb76862b88cce4032/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5592.00 ((SQL11_SP2_QFE-CU).150417-1510 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/ade94be306d74bdea416c6d4efd8d8482/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5592.00 ((SQL11_SP2_QFE-CU).150417-1510 )
@@ -797,10 +899,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU5 - 11.0.5582.0 - x64 (3037255)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU5 - 11.0.5582.0 - x64 (3037255)
-$outputFolder = 'c:\sqlsyms\11.0.5582.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5582.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/8badafbcc6334b139d67b83c61e1ad632/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5582.00 ((SQL11_SP2_QFE-CU).150227-1800 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/c736d839f6f54501a94ccd22ec14d3552/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5582.00 ((SQL11_SP2_QFE-CU).150227-1800 )
@@ -813,10 +917,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU5 - 11.0.5582.0 - x86 (3037255)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU5 - 11.0.5582.0 - x86 (3037255)
-$outputFolder = 'c:\sqlsyms\11.0.5582.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5582.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/3a47214af54f43b494f0ea53b36d1a3a2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5582.00 ((SQL11_SP2_QFE-CU).150227-1813 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/8b32b6454ee742eb98916880e92325292/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5582.00 ((SQL11_SP2_QFE-CU).150227-1813 )
@@ -829,10 +935,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU4 - 11.0.5569.0 - x64 (3007556)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU4 - 11.0.5569.0 - x64 (3007556)
-$outputFolder = 'c:\sqlsyms\11.0.5569.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5569.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/362c792ee0e84038a70ca60e9d73670d2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5569.00 ((SQL11_SP2_QFE-CU).150109-1123 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a0ca918076554d4c933045287d5096ed2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5569.00 ((SQL11_SP2_QFE-CU).150109-1123 )
@@ -845,10 +953,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU4 - 11.0.5569.0 - x86 (3007556)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU4 - 11.0.5569.0 - x86 (3007556)
-$outputFolder = 'c:\sqlsyms\11.0.5569.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5569.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/0f05bf5e3ab14d13a90d394d10fb3ee32/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5569.00 ((SQL11_SP2_QFE-CU).150109-1126 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/0467323f452c4c889bb8c03eb9245e482/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5569.00 ((SQL11_SP2_QFE-CU).150109-1126 )
@@ -861,10 +971,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU3 - 11.0.5556.0 - x64 (3002049)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU3 - 11.0.5556.0 - x64 (3002049)
-$outputFolder = 'c:\sqlsyms\11.0.5556.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5556.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/d1a00b8b404a457b9d366e7db692612c2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5556.00 ((SQL11_SP2_QFE-CU).141031-1640 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/caa84e0b43e5423dabd502cf51fcef3a2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5556.00 ((SQL11_SP2_QFE-CU).141031-1640 )
@@ -877,10 +989,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU3 - 11.0.5556.0 - x86 (3002049)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU3 - 11.0.5556.0 - x86 (3002049)
-$outputFolder = 'c:\sqlsyms\11.0.5556.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5556.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/5918d9b7678849c49bbb3f5da4e3a0282/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5556.00 ((SQL11_SP2_QFE-CU).141031-1639 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/00b4161353c44d8e8a3f856e666b09162/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5556.00 ((SQL11_SP2_QFE-CU).141031-1639 )
@@ -893,10 +1007,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU2 - 11.0.5548.0 - x64 (2983175)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU2 - 11.0.5548.0 - x64 (2983175)
-$outputFolder = 'c:\sqlsyms\11.0.5548.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5548.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/99205f110e104780bcd50b13b8b2ef602/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5548.00 ((SQL11_SP2_QFE-CU).140906-1703 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/cae73ab941a5449bb04d577b8ac0ee2e2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5548.00 ((SQL11_SP2_QFE-CU).140906-1703 )
@@ -909,10 +1025,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU2 - 11.0.5548.0 - x86 (2983175)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU2 - 11.0.5548.0 - x86 (2983175)
-$outputFolder = 'c:\sqlsyms\11.0.5548.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5548.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/3e037ba29b3e4225ae410c337d79bd8c2/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5548.00 ((SQL11_SP2_QFE-CU).140906-1802 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/b45cf018f0f54771a95e71eaaa28a88e2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5548.00 ((SQL11_SP2_QFE-CU).140906-1802 )
@@ -925,10 +1043,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU1 - 11.0.5532.0 - x64 (2976982)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU1 - 11.0.5532.0 - x64 (2976982)
-$outputFolder = 'c:\sqlsyms\11.0.5532.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5532.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/cbf110ac14d94a8cb27f29d7def6e2832/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5532.00 ((SQL11_SP2_QFE-CU).140714-1446 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/5ef74be1c5314aa38320fa24e34e51c72/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5532.00 ((SQL11_SP2_QFE-CU).140714-1446 )
@@ -941,10 +1061,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 CU1 - 11.0.5532.0 - x86 (2976982)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 CU1 - 11.0.5532.0 - x86 (2976982)
-$outputFolder = 'c:\sqlsyms\11.0.5532.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5532.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/35685e9861dd48aaae7cc5b16bd328122/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5532.00 ((SQL11_SP2_QFE-CU).140714-1449 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/894411a3cde84440964e7d15e54a42f22/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5532.00 ((SQL11_SP2_QFE-CU).140714-1449 )
@@ -957,10 +1079,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 SP2 - 11.0.5058.0 - x64 (2958429)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 SP2 - 11.0.5058.0 - x64 (2958429)
-$outputFolder = 'c:\sqlsyms\11.0.5058.0\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5058.0\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/ee0459385983426284e7a607384e4bf62/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5058.00 ((SQL11_PCU_Main).140514-1820 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/fbafcdb326434a41a09d549fbf6e8f062/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5058.00 ((SQL11_PCU_Main).140514-1820 )
@@ -973,10 +1097,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial110.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2012 SP2 SP2 - 11.0.5058.0 - x86 (2958429)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2012 SP2 SP2 - 11.0.5058.0 - x86 (2958429)
-$outputFolder = 'c:\sqlsyms\11.0.5058.0\x86' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\11.0.5058.0\x86' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\sqldk.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqldk.pdb/9a6c2fb9f9ad46b7b240b1cd3f7782312/sqldk.pdb' -OutFile "$outputFolder\sqldk.pdb" } # File version 2011.0110.5058.00 ((SQL11_PCU_Main).140514-1623 )
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/1c6fd82d91f84e9b9ebca1a6a1bfb80d2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2011.0110.5058.00 ((SQL11_PCU_Main).140514-1623 )

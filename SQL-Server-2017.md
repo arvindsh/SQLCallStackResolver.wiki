@@ -1,8 +1,10 @@
 # SQL Server 2017 RTM Oct 2023 CU31 + GDR - 14.0.3465.1 - x64 (KB5029376)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM Oct 2023 CU31 + GDR - 14.0.3465.1 - x64 (KB5029376)
-$outputFolder = 'c:\sqlsyms\14.0.3465.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3465.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/e3e6aec43dd2497298ac256b52c328a42/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3465.01 ((SQL17_RTM_QFE-CU).230730-2157)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/3d82e146f25e47ac90614332429cc7892/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3465.01 ((SQL17_RTM_QFE-CU).230730-2157)
@@ -19,10 +21,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM Feb 2023 CU31 GDR - 14.0.3460.9 - x64 (KB5021126)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM Feb 2023 CU31 GDR - 14.0.3460.9 - x64 (KB5021126)
-$outputFolder = 'c:\sqlsyms\14.0.3460.9\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3460.9\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3b890d8c21414d7a9e2ed0ecc6bd85922/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3460.09 ((SQL17_RTM_QFE-CU).230125-1557)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/ead58bfce6fc47a09b6f5ae6212a80442/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3460.09 ((SQL17_RTM_QFE-CU).230125-1557)
@@ -39,10 +43,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU31 - 14.0.3456.2 - x64 (KB5016884)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU31 - 14.0.3456.2 - x64 (KB5016884)
-$outputFolder = 'c:\sqlsyms\14.0.3456.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3456.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/6b8d73296f2a43c0aaece145b1af4be32/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3456.02 ((SQL17_RTM_QFE-CU).220902-1738)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/10fceba765824ddbb15126f041ad89fc2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3456.02 ((SQL17_RTM_QFE-CU).220902-1738)
@@ -59,10 +65,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU30 - 14.0.3451.2 - x64 (KB5013756)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU30 - 14.0.3451.2 - x64 (KB5013756)
-$outputFolder = 'c:\sqlsyms\14.0.3451.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3451.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/c6e759459bc643d1bae0566292b97ee02/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3451.02 ((SQL17_RTM_QFE-CU).220623-0058)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/54e91bfe0c0c4a74b04d9b8dc67ec9372/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3451.02 ((SQL17_RTM_QFE-CU).220623-0058)
@@ -79,10 +87,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU29 + Jun 2022 GDR - 14.0.3445.2 - x64 (KB5014553)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU29 + Jun 2022 GDR - 14.0.3445.2 - x64 (KB5014553)
-$outputFolder = 'c:\sqlsyms\14.0.3445.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3445.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/7add1b9a09d145d690fe6edc10eb93062/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3445.02 ((SQLServer2017-CU21-OD).220529-1916)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/18167ed36b434a199b71883b3479e0dd2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3445.02 ((SQLServer2017-CU21-OD).220529-1916)
@@ -99,10 +109,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU29 - 14.0.3436.1 - x64 (KB5010786)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU29 - 14.0.3436.1 - x64 (KB5010786)
-$outputFolder = 'c:\sqlsyms\14.0.3436.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3436.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/e72f3d5fdb8244ec8a0b3b53a8a8401c2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3436.01 ((SQL17_RTM_QFE-CU).220318-2005)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e292e50e6bf64513959360bec88b48e92/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3436.01 ((SQL17_RTM_QFE-CU).220318-2005)
@@ -119,10 +131,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU28 - 14.0.3430.2 - x64 (KB5008084)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU28 - 14.0.3430.2 - x64 (KB5008084)
-$outputFolder = 'c:\sqlsyms\14.0.3430.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3430.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/35dc949ec2ec4afc859faa62e16c62022/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3430.02 ((SQL17_RTM_QFE-CU).211217-2212)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/02e0e5b6c9054b1e91c166908f5bf1df2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3430.02 ((SQL17_RTM_QFE-CU).211217-2212)
@@ -139,10 +153,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU27 - 14.0.3421.10 - x64 (KB5006944)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU27 - 14.0.3421.10 - x64 (KB5006944)
-$outputFolder = 'c:\sqlsyms\14.0.3421.10\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3421.10\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/d65fc576791c4d4e97a50faa70d135d02/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3421.10 ((SQL17_RTM_QFE-CU).211014-0721)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/12d8127b9430478c98f781406ee119c72/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3421.10 ((SQL17_RTM_QFE-CU).211014-0721)
@@ -159,10 +175,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU26 - 14.0.3411.3 - x64 (KB5005226)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU26 - 14.0.3411.3 - x64 (KB5005226)
-$outputFolder = 'c:\sqlsyms\14.0.3411.3\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3411.3\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/56af874cb5774894825d8e204270267d2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3411.03 ((SQL17_RTM_QFE-CU).210824-1634)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/cc163380d2e043338428d47741ea39f92/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3411.03 ((SQL17_RTM_QFE-CU).210824-1634)
@@ -179,10 +197,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU25 - 14.0.3401.7 - x64 (KB5003830)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU25 - 14.0.3401.7 - x64 (KB5003830)
-$outputFolder = 'c:\sqlsyms\14.0.3401.7\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3401.7\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/ba790984545640ab8db65d6eb74b81372/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3401.07 ((SQL17_RTM_QFE-CU).210625-2040)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a4937d5323f24c01a09a379624b64a722/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3401.07 ((SQL17_RTM_QFE-CU).210625-2040)
@@ -199,10 +219,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU24 - 14.0.3391.2 - x64 (KB5001228)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU24 - 14.0.3391.2 - x64 (KB5001228)
-$outputFolder = 'c:\sqlsyms\14.0.3391.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3391.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/1dfa4782caa349beb8496f312eaf12792/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3391.02 ((SQL17_RTM_QFE-CU).210428-1707)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/3cfb8d8dd38a449aad93f53a1848f8c32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3391.02 ((SQL17_RTM_QFE-CU).210428-1707)
@@ -219,10 +241,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU23 - 14.0.3381.3 - x64 (KB5000685)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU23 - 14.0.3381.3 - x64 (KB5000685)
-$outputFolder = 'c:\sqlsyms\14.0.3381.3\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3381.3\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/a775c9afbf8d450e821d0ac4713732322/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3381.03 ((SQL17_RTM_QFE-CU).210209-1942)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/b5cb463b79f7408d889a5411fceec3182/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3381.03 ((SQL17_RTM_QFE-CU).210209-1942)
@@ -239,10 +263,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU22+Jan 2021 GDR - 14.0.3370.1 - x64 (KB4583457)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU22+Jan 2021 GDR - 14.0.3370.1 - x64 (KB4583457)
-$outputFolder = 'c:\sqlsyms\14.0.3370.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3370.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/0ba1af2cf43644c0ab663f6eb28fd7312/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3370.01 ((SQLServer2017-CU21-OD).201107-0203)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/1aab5b63f0bf4936b3d7eec9b301d19c2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3370.01 ((SQLServer2017-CU21-OD).201107-0203)
@@ -259,10 +285,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU22 - 14.0.3356.20 - x64 (KB4577467)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU22 - 14.0.3356.20 - x64 (KB4577467)
-$outputFolder = 'c:\sqlsyms\14.0.3356.20\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3356.20\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3045c9bf66f54c9881ec79beaeab51292/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3356.20 ((SQL17_RTM_QFE-CU).200821-0505)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/106c8c1066bf45eaa0277f58783c17782/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3356.20 ((SQL17_RTM_QFE-CU).200821-0505)
@@ -279,10 +307,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU21 - 14.0.3335.7 - x64 (KB4557397)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU21 - 14.0.3335.7 - x64 (KB4557397)
-$outputFolder = 'c:\sqlsyms\14.0.3335.7\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3335.7\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/eb5a565f1039423ab57f1b0c07f2cf062/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3335.07 ((SQL17_RTM_QFE-CU).200613-0316)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a95c4feb63e24e859cc3ea84c66738362/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3335.07 ((SQL17_RTM_QFE-CU).200613-0316)
@@ -299,10 +329,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU20 - 14.0.3294.2 - x64 (KB4541283)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU20 - 14.0.3294.2 - x64 (KB4541283)
-$outputFolder = 'c:\sqlsyms\14.0.3294.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3294.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/bee1fad8fac344258a08781c73e86ed52/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3294.02 ((SQL17_RTM_QFE-CU).200313-2113)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/2a5c5b4ca34b4406b4458d69ac3e4cae2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3294.02 ((SQL17_RTM_QFE-CU).200313-2113)
@@ -319,10 +351,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU19 - 14.0.3281.6 - x64 (KB4535007)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU19 - 14.0.3281.6 - x64 (KB4535007)
-$outputFolder = 'c:\sqlsyms\14.0.3281.6\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3281.6\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/77d53ce9ab0d4543b6625be66af453422/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3281.06 ((SQL17_RTM_QFE-CU).200124-0352)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e19ffa5d57f24259a2a98fdd90289e152/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3281.06 ((SQL17_RTM_QFE-CU).200124-0352)
@@ -339,10 +373,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU18 - 14.0.3257.3 - x64 (KB4527377)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU18 - 14.0.3257.3 - x64 (KB4527377)
-$outputFolder = 'c:\sqlsyms\14.0.3257.3\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3257.3\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/0cf29846f3c24e78ad6c68ffc23c958b2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3257.03 ((SQL17_RTM_QFE-CU).191116-0848)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/edc4c7b44f9842f5ba869f71b5d409d72/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3257.03 ((SQL17_RTM_QFE-CU).191116-0848)
@@ -359,10 +395,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU17 - 14.0.3238.1 - x64 (KB4515579)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU17 - 14.0.3238.1 - x64 (KB4515579)
-$outputFolder = 'c:\sqlsyms\14.0.3238.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3238.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/5e50e02ad0cf43da8949c7caa26c49f92/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3238.01 ((SQLServer2017-CU14).190913-2228)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/fdb5ae5d994745f5b29bd9e5a44cfbac2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3238.01 ((SQLServer2017-CU14).190913-2228)
@@ -379,10 +417,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU16 - 14.0.3223.3 - x64 (KB4508218)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU16 - 14.0.3223.3 - x64 (KB4508218)
-$outputFolder = 'c:\sqlsyms\14.0.3223.3\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3223.3\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/cc2cb01a74b84342bad196721c4b229a2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3223.03 ((SQLServer2017-CU14).190712-2335)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/b6830a8a29e746f7a9e334bbc16f73cd2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3223.03 ((SQLServer2017-CU14).190712-2335)
@@ -399,10 +439,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU15+GDR - 14.0.3192.2 - x64 (KB4505225)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU15+GDR - 14.0.3192.2 - x64 (KB4505225)
-$outputFolder = 'c:\sqlsyms\14.0.3192.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3192.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/122fc135abf24465ba9e6be0a6274eb32/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/207221dfd01a4ecda2e45a5be4afa8342/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3192.02 ((SQLServer2017-CU14).190615-0703)
@@ -419,10 +461,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM Hotfix for CU15 - 14.0.3164.1 - x64 (4506633)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM Hotfix for CU15 - 14.0.3164.1 - x64 (4506633)
-$outputFolder = 'c:\sqlsyms\14.0.3164.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3164.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/5f0e68f3162641ad8d035c501c0b697c2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3164.01 ((SQLServer2017-CU15-OD).190529-2332)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f90eacadd1904231a7dc6326c4ab53af2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3164.01 ((SQLServer2017-CU15-OD).190529-2332)
@@ -439,10 +483,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU15 - 14.0.3162.1 - x64 (KB4498951)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU15 - 14.0.3162.1 - x64 (KB4498951)
-$outputFolder = 'c:\sqlsyms\14.0.3162.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3162.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/1dfc724617524d0b81e6c9bfe5a3fa922/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3162.01 ((SQLServer2017-CU14).190516-0147)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/5b6770d3a2954ad38fcf61d69b2406f62/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3162.01 ((SQLServer2017-CU14).190516-0147)
@@ -459,10 +505,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU14+GDR - 14.0.3103.1 - x64 (KB4494352)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU14+GDR - 14.0.3103.1 - x64 (KB4494352)
-$outputFolder = 'c:\sqlsyms\14.0.3103.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3103.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3d4403b9c1644b51ae4e8518d6ce10852/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3103.01 ((SQLServer2017-CU14).190323-0508)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/dd1cd60ea219405ba26b3549a087d7cd2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3103.01 ((SQLServer2017-CU14).190323-0508)
@@ -479,10 +527,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU14 - 14.0.3076.1 - x64 (KB4484710)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU14 - 14.0.3076.1 - x64 (KB4484710)
-$outputFolder = 'c:\sqlsyms\14.0.3076.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3076.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/9dc4b5b9129b4d90aca76c656a8a7cdb2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3076.01 ((SQLServer2017-CU14).190313-0159)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/12a634d42b0a466fa8892f030ec414cf2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3076.01 ((SQLServer2017-CU14).190313-0159)
@@ -499,10 +549,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU13 - 14.0.3048.4 - x64 (KB4466404)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU13 - 14.0.3048.4 - x64 (KB4466404)
-$outputFolder = 'c:\sqlsyms\14.0.3048.4\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3048.4\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/db7d37e644684c76aca6244566f04ddb2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3048.04 ((SQLServer2017-CU13).181130-2004)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/deb451448a184a019d15fbecb4b3dbd42/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3048.04 ((SQLServer2017-CU13).181130-2004)
@@ -519,10 +571,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU12 - 14.0.3045.24 - x64 (KB4464082)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU12 - 14.0.3045.24 - x64 (KB4464082)
-$outputFolder = 'c:\sqlsyms\14.0.3045.24\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3045.24\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/e1a278df9008417880471554645ffe0e2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3045.24 ((SQLServer2017-CU12).181019-0539)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/0f960e0b699d427db586034ed7b0fdef2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3045.24 ((SQLServer2017-CU12).181019-0539)
@@ -539,10 +593,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU11 - 14.0.3038.14 - x64 (KB4462262)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU11 - 14.0.3038.14 - x64 (KB4462262)
-$outputFolder = 'c:\sqlsyms\14.0.3038.14\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3038.14\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/33fb5fb0d73a441090eb718412270dbd2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3038.14 ((SQLServer2017-CU11).180914-1944)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/c9ed01ded3264172a6a840a1510a9e082/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3038.14 ((SQLServer2017-CU11).180914-1944)
@@ -559,10 +615,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU10 - 14.0.3037.1 - x64 (KB4342123)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU10 - 14.0.3037.1 - x64 (KB4342123)
-$outputFolder = 'c:\sqlsyms\14.0.3037.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3037.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/bd9f49c63360495684146dfce60449ca2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3037.01 ((SQLServer2017-CU10).180727-1609)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a7ac68d2a55042d4b014d983ca4dc5652/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3037.01 ((SQLServer2017-CU10).180727-1609)
@@ -579,10 +637,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU9 + GDR - 14.0.3035.2 - x64 (KB4293805)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU9 + GDR - 14.0.3035.2 - x64 (KB4293805)
-$outputFolder = 'c:\sqlsyms\14.0.3035.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3035.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/2cd60104c58545f8930beb63ebc961542/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3035.02 ((SQLServer2017-CU9-GDR).180707-0051)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/0960eef2f5f74555a6bc0201f30b2dd32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3035.02 ((SQLServer2017-CU9-GDR).180707-0051)
@@ -599,10 +659,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU9 - 14.0.3030.27 - x64 (KB4341265)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU9 - 14.0.3030.27 - x64 (KB4341265)
-$outputFolder = 'c:\sqlsyms\14.0.3030.27\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3030.27\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/66034bb7692f47b68d91508392748a702/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3030.27 ((SQLServer2017-CU9).180630-0026)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/cd0f72d319dd45b48226d59a0a4d1b942/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3030.27 ((SQLServer2017-CU9).180630-0026)
@@ -619,10 +681,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU8 - 14.0.3029.16 - x64 (KB4338363)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU8 - 14.0.3029.16 - x64 (KB4338363)
-$outputFolder = 'c:\sqlsyms\14.0.3029.16\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3029.16\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/5525b238911a499ca15f316ab6c962822/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3029.16 ((SQLServer2017-CU8).180613-1911)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/1399d2afb4264c55b70e45f70f798bf22/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3029.16 ((SQLServer2017-CU8).180613-1911)
@@ -639,10 +703,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU7 - 14.0.3026.27 - x64 (KB4229789)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU7 - 14.0.3026.27 - x64 (KB4229789)
-$outputFolder = 'c:\sqlsyms\14.0.3026.27\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3026.27\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/10da85787e1149a58e60e6c0b2c7a1552/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3026.27 ((SQLServer2017-CU7).180510-1901)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/65dcd0640108491a9e0de5ed8058f1fb2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3026.27 ((SQLServer2017-CU7).180510-1901)
@@ -659,10 +725,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU6 - 14.0.3025.34 - x64 (KB4101464)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU6 - 14.0.3025.34 - x64 (KB4101464)
-$outputFolder = 'c:\sqlsyms\14.0.3025.34\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3025.34\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/a98a782c58784e29bbaa2c211b0f5c682/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3025.34 ((SQLServer2017-CU6).180410-0033)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f24aacbfad9e414285f7046d1d48d2be2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3025.34 ((SQLServer2017-CU6).180410-0033)
@@ -679,10 +747,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU5 - 14.0.3023.8 - x64 (KB4092643)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU5 - 14.0.3023.8 - x64 (KB4092643)
-$outputFolder = 'c:\sqlsyms\14.0.3023.8\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3023.8\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/109e36e55c01403497cc5d50c579d8532/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3023.08 ((SQLServer2017-CU5).180302-2330)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/bddaac25fb1f426da61e50a94d7fc9ab2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3023.08 ((SQLServer2017-CU5).180302-2330)
@@ -699,10 +769,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU4 - 14.0.3022.28 - x64 (KB4056498)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU4 - 14.0.3022.28 - x64 (KB4056498)
-$outputFolder = 'c:\sqlsyms\14.0.3022.28\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3022.28\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/57d7c3c8a5d0448e80136b24d0fff1c32/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3022.28 ((SQLServer2017-CU1).180209-2025)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/d579a66e0be244f4933f70d895ea0ca72/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3022.28 ((SQLServer2017-CU1).180209-2025)
@@ -719,10 +791,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU3 - 14.0.3015.40 - x64 (KB4052987)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU3 - 14.0.3015.40 - x64 (KB4052987)
-$outputFolder = 'c:\sqlsyms\14.0.3015.40\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3015.40\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/fd63f54995484f9cada261048b448e362/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3015.40 ((SQLServer2017-CU1).171222-2334)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/8e5e48eb780a41c496ec3aff3e0470dd2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3015.40 ((SQLServer2017-CU1).171222-2334)
@@ -739,10 +813,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU2 - 14.0.3008.27 - x64 (KB4052574)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU2 - 14.0.3008.27 - x64 (KB4052574)
-$outputFolder = 'c:\sqlsyms\14.0.3008.27\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3008.27\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3138403f1ce44cc1969afc40973749f12/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f1a833a2d2c34202b7302121de112bd32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3008.27 ((SQLServer2017-CU1).171116-1722)
@@ -759,10 +835,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM CU1 - 14.0.3006.16 - x64 (KB4038634)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM CU1 - 14.0.3006.16 - x64 (KB4038634)
-$outputFolder = 'c:\sqlsyms\14.0.3006.16\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.3006.16\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/87eba05ec89242d9927509fa7cd4df222/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e801003d9d0e480aaf2a9961f14722be2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
@@ -779,10 +857,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM Oct 2023 GDR - 14.0.2052.1 - x64 (KB5029375)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM Oct 2023 GDR - 14.0.2052.1 - x64 (KB5029375)
-$outputFolder = 'c:\sqlsyms\14.0.2052.1\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2052.1\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/885e7f61e78141429efd5ab3ef5c2f632/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.2052.01 ((SQL17_RTM_GDR).230801-1805)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/e16e9f725bd6408f9f36bd731d79a3b32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.2052.01 ((SQL17_RTM_GDR).230801-1805)
@@ -799,10 +879,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM Feb 2023 GDR - 14.0.2047.8 - x64 (KB5021127)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM Feb 2023 GDR - 14.0.2047.8 - x64 (KB5021127)
-$outputFolder = 'c:\sqlsyms\14.0.2047.8\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2047.8\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/586f562367e44a529b12f0da3f5983312/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.2047.08 ((SQL17_RTM_GDR).230125-1554)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/69cd0f7d59a54650b97a5c896ef3bb1d2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.2047.08 ((SQL17_RTM_GDR).230125-1554)
@@ -819,10 +901,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM Jun 2022 GDR - 14.0.2042.3 - x64 (KB5014354)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM Jun 2022 GDR - 14.0.2042.3 - x64 (KB5014354)
-$outputFolder = 'c:\sqlsyms\14.0.2042.3\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2042.3\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/aa95c29ee9454f7d84b0aa9c496e9b8a2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.2042.03 ((SQL17_RTM_GDR).220430-0343)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/bc5f4e43c055474eb520048c6ade1b902/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.2042.03 ((SQL17_RTM_GDR).220430-0343)
@@ -839,10 +923,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM GDR - Jan 2021 - 14.0.2037.2 - x64 (KB4583456)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM GDR - Jan 2021 - 14.0.2037.2 - x64 (KB4583456)
-$outputFolder = 'c:\sqlsyms\14.0.2037.2\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2037.2\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/fe1142dce2a14cdaaa53983e81cd60162/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.2037.02 ((SQL17_RTM_GDR).201103-0256)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/cf60391882f24a79b39000e54aa47fda2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.2037.02 ((SQL17_RTM_GDR).201103-0256)
@@ -859,10 +945,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM GDR - 14.0.2014.14 - x64 (KB4494351)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2014.14 - x64 (KB4494351)
-$outputFolder = 'c:\sqlsyms\14.0.2014.14\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2014.14\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3b83b1a537f04ab3a16e88432d682bcb2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.2014.14 ((SQL17_RTM_GDR).190405-1545)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/d72fae04d4364d2f9fddc737646f1baa2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.2014.14 ((SQL17_RTM_GDR).190405-1545)
@@ -879,10 +967,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM GDR - 14.0.2002.14 - x64 (KB4293803)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2002.14 - x64 (KB4293803)
-$outputFolder = 'c:\sqlsyms\14.0.2002.14\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2002.14\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/eede151a1fe14c888e12bd2cd18499342/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.2002.14 ((SQL17_RTM_GDR).180721-1410)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/1365eb638bb547fb8dda02460ccb1db32/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.2002.14 ((SQL17_RTM_GDR).180721-1410)
@@ -899,10 +989,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM GDR - 14.0.2000.63 - x64 (KB4057122)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM GDR - 14.0.2000.63 - x64 (KB4057122)
-$outputFolder = 'c:\sqlsyms\14.0.2000.63\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.2000.63\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/48cf4690e5f34376afb5a53a8f8ab45d2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.2000.63 ((SQL17_RTM_GDR).171222-2325)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/efc35e061a2a4daf97ee2bac1f6a96302/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.2000.63 ((SQL17_RTM_GDR).171222-2325)
@@ -919,10 +1011,12 @@ if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebReques
 ```
 
 # SQL Server 2017 RTM RTM - 14.0.1000.169 - x64 (NA)
-Note: usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
 ``` powershell
 # SQL Server 2017 RTM RTM - 14.0.1000.169 - x64 (NA)
-$outputFolder = 'c:\sqlsyms\14.0.1000.169\x64' # <<change this output folder if needed>>'
+$outputFolder = 'c:\sqlsyms\14.0.1000.169\x64' # NOTE: Change this output folder as needed.
 mkdir -f $outputFolder
 if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/3cbcf6039e774ef7b3216ad46ed66e162/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.1000.169 ((SQLServer).170822-2340)
 if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f188529c1026441ea07ad838452c34832/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.1000.169 ((SQLServer).170822-2340)
