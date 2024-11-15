@@ -1,3 +1,25 @@
+# SQL Server 2017 RTM CU31 + Nov 2024 GDR - 14.0.3485.1 - x64 (KB5046858)
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
+``` powershell
+# SQL Server 2017 RTM CU31 + Nov 2024 GDR - 14.0.3485.1 - x64 (KB5046858)
+$outputFolder = 'c:\sqlsyms\14.0.3485.1\x64' # NOTE: Change this output folder as needed.
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/c8b7012264fd47e8933539be0399f4962/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/83fd480175294cd3bb6cf0e5405b1eee2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/f3036a466c394443ac4bc8b36eaf70862/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/fa7d5c14bd5f4fb4a6bd60b40ed8951d2/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/6b64a787bdd04507898ada2c1c1568483/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/bf5d97ca018b4a05bb39f0bc6d3ea2492/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/28e7e87f295a499e8411d6cb11b1e3541/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/c3254b6a3ab148d0a6817523d478a4661/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/1f6d8580c04f4fe8959d81221007c3f51/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/f616603301ed4d39b32c9a6412683fed1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/71e21fde3b264909ac482403f13192e72/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial140.pdb/a932cd6c17d94648ad34b11d1efb12381/SqlServerSpatial140.pdb' -OutFile "$outputFolder\SqlServerSpatial140.pdb" } # File version 2017.0140.3485.01 ((SQL17_RTM_QFE-CU).241017-2228)
+```
+
 # SQL Server 2017 RTM CU31 + Oct 2024 GDR - 14.0.3480.1 - x64 (KB5046061)
 > [!NOTE]
 > Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
@@ -920,6 +942,28 @@ if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'ht
 if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/85149cd8bce34a5d80e738205084b92a1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
 if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/641d7dfd397d4232a6cf7ccc61db3ec32/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
 if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial140.pdb/8638d4f06b4442fc8560ea039e64ce791/SqlServerSpatial140.pdb' -OutFile "$outputFolder\SqlServerSpatial140.pdb" } # File version 2017.0140.3006.16 ((SQLServer2017-CU1).171019-0548)
+```
+
+# SQL Server 2017 RTM Nov 2024 GDR - 14.0.2070.1 - x64 (KB5046857)
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
+``` powershell
+# SQL Server 2017 RTM Nov 2024 GDR - 14.0.2070.1 - x64 (KB5046857)
+$outputFolder = 'c:\sqlsyms\14.0.2070.1\x64' # NOTE: Change this output folder as needed.
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/841522e5af2844c3830efb7db2774e562/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/bf6bbc8519e24ccd82b9ac815e0ab31d2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/4c0b6e9d4ac3423190b7aacac9b229ed2/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/1b7c4594f69f4ea684319cda5319a2b12/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/f23ec1f4fb5e4de8a4b6509e0aa1a6ba3/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/2417cd6d14e445ae914a2ff22d8a5ab32/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/7266bb7db83e4332a364d771fd22f56b1/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/918355465a3d4ee5afb7fcd2c44d6fcf1/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/42ce3b5970e24cdebbe3c5c2efd5feeb1/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/10b5f3a4dbf74a0bada0c7bcb24840741/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/6d6fe6a05fbb4c54881af8798713a38f2/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial140.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial140.pdb/51b43ca930274ffc96304402388773031/SqlServerSpatial140.pdb' -OutFile "$outputFolder\SqlServerSpatial140.pdb" } # File version 2017.0140.2070.01 ((SQL17_RTM_GDR).241014-0322)
 ```
 
 # SQL Server 2017 RTM Oct 2024 GDR - 14.0.2065.1 - x64 (KB5046058)

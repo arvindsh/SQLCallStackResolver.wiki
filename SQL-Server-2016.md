@@ -1,3 +1,25 @@
+# SQL Server 2016 SP3 Azure Connect Pack + Nov 2024 GDR - 13.0.7050.2 - x64 (KB5046856)
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
+``` powershell
+# SQL Server 2016 SP3 Azure Connect Pack + Nov 2024 GDR - 13.0.7050.2 - x64 (KB5046856)
+$outputFolder = 'c:\sqlsyms\13.0.7050.2\x64' # NOTE: Change this output folder as needed.
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/ad3cd065c05440b396e697515dcefbb91/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/5f4a53e1181842d5a0a9b36ec42cbd2b1/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/0d46b400b64b4229bf9ce10959a340001/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/63aa291db6964ba3b0cf5a8030405d261/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/1d627d0885f54f92b9661fe833407efb2/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/cb26ab5710bd42a69aaafc28b834b7741/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/b7eb7ce50cbd4fa781f42f5207d170351/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/fca5beb08bc94d36ae4b945471d3a7061/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/50dd864aa79b43f6adde88ed7869f98c1/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/82398edcd84543309adf333dd874ee6d1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/454bd9995bf946bca96e26ea5cbe2dc41/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial130.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial130.pdb/8986ffbe62c445d3b41bcbf4935fdaae1/SqlServerSpatial130.pdb' -OutFile "$outputFolder\SqlServerSpatial130.pdb" } # File version 2015.0131.7050.02 ((SQL16_SP3_QFE-CU).241013-1930)
+```
+
 # SQL Server 2016 SP3 Azure Connect Pack + Oct 2024 GDR - 13.0.7045.2 - x64 (KB5046062)
 > [!NOTE]
 > Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
@@ -150,6 +172,28 @@ if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'ht
 if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/f3cba4e9c0cb48ed9821c2edc588ad481/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2015.0131.7000.253 ((SQL16_SP3_QFE-CU).220507-0208)
 if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/5dd1d071b29c47678383db8aeff306a02/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2015.0131.7000.253 ((SQL16_SP3_QFE-CU).220507-0208)
 if (-not (Test-Path "$outputFolder\SqlServerSpatial130.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial130.pdb/0ba135c7f41e403ca0d1dcfe1de820d41/SqlServerSpatial130.pdb' -OutFile "$outputFolder\SqlServerSpatial130.pdb" } # File version 2015.0131.7000.253 ((SQL16_SP3_QFE-CU).220507-0208)
+```
+
+# SQL Server 2016 SP3 SP3 + Nov 2024 GDR - 13.0.6455.2 - x64 (KB5046855)
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
+``` powershell
+# SQL Server 2016 SP3 SP3 + Nov 2024 GDR - 13.0.6455.2 - x64 (KB5046855)
+$outputFolder = 'c:\sqlsyms\13.0.6455.2\x64' # NOTE: Change this output folder as needed.
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/7ecb17fa751a49458cb3628a1a18cedb1/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/4e992ecc1e714f1ab31a5a032f8ad9fe1/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/834fe81d0ec54a9aa28ec2ffd7cb04681/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/498d4697a7954a4e9ce39e7f9581291f1/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/d8907787631a4fbe9acf2bbad82d7dc62/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/c454877a55bd4d44bc47bec119da570d1/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/e8adf95282be46ca8b55f775853123eb1/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/dd36613410714f9faddb870f3738611c1/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/139e2c9d9f244100aee67c3f7bcea4a01/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/ca5cee4800d84e7eb3e525507760d35e1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/41199e258d9b447db950751dc95ae4351/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial130.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial130.pdb/5c6be8a218434be8bb59b5f09f4b0ba61/SqlServerSpatial130.pdb' -OutFile "$outputFolder\SqlServerSpatial130.pdb" } # File version 2015.0131.6455.02 ((SQL16_SP3_GDR).241013-1956)
 ```
 
 # SQL Server 2016 SP3 SP3 + Oct 2024 GDR - 13.0.6450.1 - x64 (KB5046063)
