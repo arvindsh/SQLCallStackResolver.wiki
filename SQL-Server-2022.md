@@ -1,3 +1,25 @@
+# SQL Server 2022 RTM CU17 - 16.0.4175.1 - x64 (KB5048038)
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
+``` powershell
+# SQL Server 2022 RTM CU17 - 16.0.4175.1 - x64 (KB5048038)
+$outputFolder = 'c:\sqlsyms\16.0.4175.1\x64' # NOTE: Change this output folder as needed.
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/51c9ebc40c5142229c8c41ecf8886e232/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/a6bd85c2fb824accbbe25233e10d4c6c2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/456afbaf3ddd4f149173829d52ffd0d22/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/0f3305fb6729458097cabdd6e11007882/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/897a8faa15f14f468ae45ef3ef0941f91/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/e584093f9dd14039a31d5e26bc53b37a2/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/2d8dd93a0a51405e832ff95bdf2cf72f1/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/05c901e2704d4b389d1f8b44b15a8b911/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/ecec9edefc834f7a8c49403c866b05ee1/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/2567346f37814fc9a1fbea507d235a9b1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/788a455c02b34035a16164d856ee1ed42/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial160.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial160.pdb/9a74a1fb5abe42379447ef42cceb53f71/SqlServerSpatial160.pdb' -OutFile "$outputFolder\SqlServerSpatial160.pdb" } # File version 2022.0160.4175.01 ((sql2022_rtm_qfe-cu17).241213-1623)
+```
+
 # SQL Server 2022 RTM CU16 - 16.0.4165.4 - x64 (KB5048033)
 > [!NOTE]
 > Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
