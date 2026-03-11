@@ -1,3 +1,25 @@
+# SQL Server 2022 RTM CU23 + Mar 2026 GDR - 16.0.4240.4 - x64 (KB5077464)
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
+``` powershell
+# SQL Server 2022 RTM CU23 + Mar 2026 GDR - 16.0.4240.4 - x64 (KB5077464)
+$outputFolder = 'c:\sqlsyms\16.0.4240.4\x64' # NOTE: Change this output folder as needed.
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/16c74f851e1340ef984af8a30a0396ae2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/ee9f38b0a7ef4a57ae0f8d792f5af4b62/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/ef94bb5d70044f3bbbc96b6a07892c582/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/a782c67145c54158a24422083151416b2/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/43e5cded6ac44b5a972e8687e3a1afb31/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/280e335a40eb405e823ead46e510ec992/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/fc91e10d29754cf7b016b12400860f971/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/e4952d38261d4975a862f5dd47afbd111/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/cda59e834caf482caad7b4389a4ef8741/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/8590fef0e2844e998f78a9abcfff291d1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/38f318ed29a446c4a83214aede1fc8af2/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial160.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial160.pdb/29aacf1b8bae4bda813647ebd503127c1/SqlServerSpatial160.pdb' -OutFile "$outputFolder\SqlServerSpatial160.pdb" } # File version 2022.0160.4240.04 ((sql2022_rtm_qfe-cu23-gdr1).260213-2154)
+```
+
 # SQL Server 2022 RTM CU23 - 16.0.4236.2 - x64 (KB5078297)
 > [!NOTE]
 > Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
@@ -766,6 +788,28 @@ if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'ht
 if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/34138645e13a4644ae57fc3bbdadb1321/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2022.0160.4003.01 ((sql2022_rtm_qfe-cu1).230128-0022)
 if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/4a8fe9b8a1924b908d8046ffc91f44872/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2022.0160.4003.01 ((sql2022_rtm_qfe-cu1).230128-0022)
 if (-not (Test-Path "$outputFolder\SqlServerSpatial160.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial160.pdb/e29eb97cc6dd407cafdc62daa140b35c1/SqlServerSpatial160.pdb' -OutFile "$outputFolder\SqlServerSpatial160.pdb" } # File version 2022.0160.4003.01 ((sql2022_rtm_qfe-cu1).230128-0022)
+```
+
+# SQL Server 2022 RTM Mar 2026 GDR - 16.0.1170.5 - x64 (KB5077465)
+> [!NOTE]
+> Usage of the Microsoft Symbol Server is covered by the license terms published [here](https://docs.microsoft.com/legal/windows-sdk/microsoft-symbol-server-license-terms).
+
+``` powershell
+# SQL Server 2022 RTM Mar 2026 GDR - 16.0.1170.5 - x64 (KB5077465)
+$outputFolder = 'c:\sqlsyms\16.0.1170.5\x64' # NOTE: Change this output folder as needed.
+mkdir -f $outputFolder
+if (-not (Test-Path "$outputFolder\SqlDK.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlDK.pdb/037c971e80c142b4a3dfba1f67422c6a2/SqlDK.pdb' -OutFile "$outputFolder\SqlDK.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\sqlmin.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlmin.pdb/f0a7f5cb34184f9a923ce9a43d1a0c1f2/sqlmin.pdb' -OutFile "$outputFolder\sqlmin.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\sqllang.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqllang.pdb/0d711e9aed2147d990aba406dc482f622/sqllang.pdb' -OutFile "$outputFolder\sqllang.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\SqlTsEs.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlTsEs.pdb/24b7a094bb504b82930a913d2a0e39632/SqlTsEs.pdb' -OutFile "$outputFolder\SqlTsEs.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\sqlaccess.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlaccess.pdb/8732d58b823043acaf70d5197bd95f5f1/sqlaccess.pdb' -OutFile "$outputFolder\sqlaccess.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\qds.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/qds.pdb/c9c43bbb99d44746b6488ac843cbf9502/qds.pdb' -OutFile "$outputFolder\qds.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\hkruntime.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkruntime.pdb/7b7dad3af16f494daefcb30dc4180deb1/hkruntime.pdb' -OutFile "$outputFolder\hkruntime.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\hkengine.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkengine.pdb/35bd2da850f240b692780ad2e7539aa91/hkengine.pdb' -OutFile "$outputFolder\hkengine.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\hkcompile.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/hkcompile.pdb/b30d301d323a48fab0f43321a8c165af1/hkcompile.pdb' -OutFile "$outputFolder\hkcompile.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\SQLOS.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SQLOS.pdb/af1a8fa693134b39afe2c6ae0a1ce5ff1/SQLOS.pdb' -OutFile "$outputFolder\SQLOS.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\sqlservr.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/sqlservr.pdb/4ce6d870ed3f4e66b1f1663fda6f34902/sqlservr.pdb' -OutFile "$outputFolder\sqlservr.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
+if (-not (Test-Path "$outputFolder\SqlServerSpatial160.pdb")) { Invoke-WebRequest -uri 'https://msdl.microsoft.com/download/symbols/SqlServerSpatial160.pdb/8222d825189b477680d9f29d69826d5a1/SqlServerSpatial160.pdb' -OutFile "$outputFolder\SqlServerSpatial160.pdb" } # File version 2022.0160.1170.05 ((sql2022_rtm_gdr16).260213-2150)
 ```
 
 # SQL Server 2022 RTM Jan 2026 GDR - 16.0.1165.1 - x64 (KB5073031)
